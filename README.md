@@ -113,12 +113,12 @@ Orbita follows your TV language. The 22 language resources cover Arabic, Czech, 
 
 Install a newer signed APK over your existing installation to keep your setup. To [report an issue](https://github.com/1Antonio1l/Orbita-Launcher/issues/new), include your TV model, Android version, Orbita version and steps to reproduce it. Remove personal information from screenshots before posting.
 
-**Version** 3.6.1 · **Build** 30610 · **Package** `it.orbita.launcher`
+**Version** 3.6.1 · **Build** 30614 · **Package** `it.orbita.launcher`
 
 APK SHA-256
 
 ```
-a0cb96deb70bcddbf291c64055967dca0fe912ddafa6babab4bd3ade3e2c51fe
+a840a92147412242584cb3e04489954c42d7b29ea938520714dd6c7d763beb58
 ```
 
 This repository distributes the Android app as a signed APK. The application source code is private.
