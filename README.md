@@ -51,13 +51,13 @@ The trailer and theme previews are promotional recreations. Available features a
 ### Option 1 — Send the APK from your phone (recommended)
 
 1. Connect your phone and TV to the same Wi-Fi network.
-2. Install the matching **Wisdomlogix Solutions** app on both devices. The name varies by store.
+2. Install the file transfer app on both your TV and your phone using the links below.
    - **Android TV, Google TV and Android phones** — [Send files to TV - File share on Google Play](https://play.google.com/store/apps/details?id=com.wisdomlogix.send.files.tv.fileshare)
    - **iPhone and iPad** — [Send files to Android TV on the App Store](https://apps.apple.com/app/id6723898949)
 3. Open the app on your TV and choose **Receive** if prompted.
 4. Open the app on your phone, select **Orbita-3.6.0.apk** from **Downloads**, then choose your TV. On iPhone, look in **Files → Downloads**.
 
-The transfer app is optional. Orbita is independent of Wisdomlogix Solutions. If the app is unavailable or you can’t select the APK, use USB instead.
+The transfer app is optional. If the app is unavailable or you can’t select the APK, use USB instead.
 
 ### Option 2 — Transfer by USB (alternative)
 
