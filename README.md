@@ -1,10 +1,10 @@
 # Orbita Launcher
 
-[![Download Orbita 3.6.0 APK](https://img.shields.io/badge/Download_APK-3.6.0_%C2%B7_1.13_MB-77e5ce?style=for-the-badge)](https://github.com/1Antonio1l/Orbita-Launcher/releases/download/v3.6.0/Orbita-3.6.0.apk)
+[![Download Orbita 3.6.1 APK](https://img.shields.io/badge/Download_APK-3.6.1_%C2%B7_1.13_MB-77e5ce?style=for-the-badge)](https://github.com/1Antonio1l/Orbita-Launcher/releases/download/v3.6.1/Orbita-3.6.1.apk)
 
-[![APK downloads](https://img.shields.io/github/downloads/1Antonio1l/Orbita-Launcher/v3.6.0/Orbita-3.6.0.apk?label=APK%20downloads&displayAssetName=false&style=flat-square&color=76e5ce)](https://github.com/1Antonio1l/Orbita-Launcher/releases/tag/v3.6.0)
+[![APK downloads](https://img.shields.io/github/downloads/1Antonio1l/Orbita-Launcher/v3.6.1/Orbita-3.6.1.apk?label=APK%20downloads&displayAssetName=false&style=flat-square&color=76e5ce)](https://github.com/1Antonio1l/Orbita-Launcher/releases/tag/v3.6.1)
 
-**[Download the signed APK](https://github.com/1Antonio1l/Orbita-Launcher/releases/download/v3.6.0/Orbita-3.6.0.apk)** · [Watch the trailer](https://github.com/1Antonio1l/Orbita-Launcher/releases/download/v3.6.0/Orbita-Trailer.mp4) · [Discussions](https://github.com/1Antonio1l/Orbita-Launcher/discussions)
+**[Download the signed APK](https://github.com/1Antonio1l/Orbita-Launcher/releases/download/v3.6.1/Orbita-3.6.1.apk)** · [Watch the trailer](https://github.com/1Antonio1l/Orbita-Launcher/releases/download/v3.6.0/Orbita-Trailer.mp4) · [Discussions](https://github.com/1Antonio1l/Orbita-Launcher/discussions)
 
 ![Orbita for Android TV and Google TV — Lightweight by design. Powerful by nature.](Orbita.png)
 
@@ -46,7 +46,7 @@ The trailer and theme previews are promotional recreations. Available features a
 
 ## Install on your TV
 
-[**Download Orbita-3.6.0.apk**](https://github.com/1Antonio1l/Orbita-Launcher/releases/download/v3.6.0/Orbita-3.6.0.apk) on your phone or computer. Choose the APK, not the ZIP or TAR archives.
+[**Download Orbita-3.6.1.apk**](https://github.com/1Antonio1l/Orbita-Launcher/releases/download/v3.6.1/Orbita-3.6.1.apk) on your phone or computer. Choose the APK, not the ZIP or TAR archives.
 
 ### Option 1 — Send the APK from your phone (recommended)
 
@@ -55,17 +55,17 @@ The trailer and theme previews are promotional recreations. Available features a
    - **Android TV, Google TV and Android phones** — [Send files to TV - File share on Google Play](https://play.google.com/store/apps/details?id=com.wisdomlogix.send.files.tv.fileshare)
    - **iPhone and iPad** — [Send files to Android TV on the App Store](https://apps.apple.com/app/id6723898949)
 3. Open the app on your TV and choose **Receive** if prompted.
-4. Open the app on your phone, select **Orbita-3.6.0.apk** from **Downloads**, then choose your TV. On iPhone, look in **Files → Downloads**.
+4. Open the app on your phone, select **Orbita-3.6.1.apk** from **Downloads**, then choose your TV. On iPhone, look in **Files → Downloads**.
 
 The transfer app is optional. If the app is unavailable or you can’t select the APK, use USB instead.
 
 ### Option 2 — Transfer by USB (alternative)
 
-Copy **Orbita-3.6.0.apk** from your computer to a USB drive, then plug the drive into your TV.
+Copy **Orbita-3.6.1.apk** from your computer to a USB drive, then plug the drive into your TV.
 
 ### Finish installation on your TV
 
-1. Open a file manager and find **Orbita-3.6.0.apk** in the transfer app’s receiving folder or on the USB drive.
+1. Open a file manager and find **Orbita-3.6.1.apk** in the transfer app’s receiving folder or on the USB drive.
 2. Select the APK and choose **Install**. If prompted, allow that file manager to install unknown apps. Turn the permission off again after installation.
 3. Open Orbita and choose your favorites. To use it as Home, open the default launcher settings if your device supports them.
 
@@ -113,12 +113,12 @@ Orbita follows your TV language. The 22 language resources cover Arabic, Czech, 
 
 Install a newer signed APK over your existing installation to keep your setup. To [report an issue](https://github.com/1Antonio1l/Orbita-Launcher/issues/new), include your TV model, Android version, Orbita version and steps to reproduce it. Remove personal information from screenshots before posting.
 
-**Version** 3.6.0 · **Build** 30606 · **Package** `it.orbita.launcher`
+**Version** 3.6.1 · **Build** 30610 · **Package** `it.orbita.launcher`
 
 APK SHA-256
 
 ```
-8d0aef2d246d6a179e7c148e16453e11256b7326c8389937f5ff853bed295d80
+a0cb96deb70bcddbf291c64055967dca0fe912ddafa6babab4bd3ade3e2c51fe
 ```
 
 This repository distributes the Android app as a signed APK. The application source code is private.
