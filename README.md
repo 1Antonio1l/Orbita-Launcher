@@ -46,10 +46,28 @@ The trailer and theme previews are promotional recreations. Available features a
 
 ## Install on your TV
 
-1. Download **Orbita-3.6.0.apk** from the release assets. GitHub’s automatic ZIP and TAR archives contain the public page files only.
-2. Transfer the APK to your TV using a USB drive or a file transfer app.
-3. Open it with a file manager. If prompted, allow that file manager to install unknown apps. Turn the permission off again after installation.
-4. Open Orbita and choose your favorites. To use it as Home, open the default launcher settings if your device supports them.
+[**Download Orbita-3.6.0.apk**](https://github.com/1Antonio1l/Orbita-Launcher/releases/download/v3.6.0/Orbita-3.6.0.apk) on your phone or computer. Choose the APK, not the ZIP or TAR archives.
+
+### Option 1 — Send the APK from your phone (recommended)
+
+1. Connect your phone and TV to the same Wi-Fi network.
+2. Install the matching **Wisdomlogix Solutions** app on both devices. The name varies by store.
+   - **Android TV, Google TV and Android phones** — [Send files to TV - File share on Google Play](https://play.google.com/store/apps/details?id=com.wisdomlogix.send.files.tv.fileshare)
+   - **iPhone and iPad** — [Send files to Android TV on the App Store](https://apps.apple.com/app/id6723898949)
+3. Open the app on your TV and choose **Receive** if prompted.
+4. Open the app on your phone, select **Orbita-3.6.0.apk** from **Downloads**, then choose your TV. On iPhone, look in **Files → Downloads**.
+
+The transfer app is optional. Orbita is independent of Wisdomlogix Solutions. If the app is unavailable or you can’t select the APK, use USB instead.
+
+### Option 2 — Transfer by USB (alternative)
+
+Copy **Orbita-3.6.0.apk** from your computer to a USB drive, then plug the drive into your TV.
+
+### Finish installation on your TV
+
+1. Open a file manager and find **Orbita-3.6.0.apk** in the transfer app’s receiving folder or on the USB drive.
+2. Select the APK and choose **Install**. If prompted, allow that file manager to install unknown apps. Turn the permission off again after installation.
+3. Open Orbita and choose your favorites. To use it as Home, open the default launcher settings if your device supports them.
 
 Android 8.0 (API 26) is the minimum OS version. Some TVs restrict launcher selection or hide permission screens. You can try Orbita before changing your default Home.
 
