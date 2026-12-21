@@ -2,7 +2,7 @@
 
 [![Download Orbita 3.6.1 APK](https://img.shields.io/badge/Download_APK-3.6.1_%C2%B7_1.13_MB-77e5ce?style=for-the-badge)](https://github.com/1Antonio1l/Orbita-Launcher/releases/download/v3.6.1/Orbita-3.6.1.apk)
 
-[![APK downloads](https://img.shields.io/github/downloads/1Antonio1l/Orbita-Launcher/v3.6.1/Orbita-3.6.1.apk?label=APK%20downloads&displayAssetName=false&style=flat-square&color=76e5ce)](https://github.com/1Antonio1l/Orbita-Launcher/releases/tag/v3.6.1)
+[![Total downloads](https://img.shields.io/github/downloads/1Antonio1l/Orbita-Launcher/total?label=Total%20downloads&style=flat-square&color=76e5ce)](https://github.com/1Antonio1l/Orbita-Launcher/releases)
 
 **[Download the signed APK](https://github.com/1Antonio1l/Orbita-Launcher/releases/download/v3.6.1/Orbita-3.6.1.apk)** · [Watch the trailer](https://github.com/1Antonio1l/Orbita-Launcher/releases/download/v3.6.0/Orbita-Trailer.mp4) · [Discussions](https://github.com/1Antonio1l/Orbita-Launcher/discussions)
 
