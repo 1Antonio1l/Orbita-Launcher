@@ -1,10 +1,10 @@
 # Orbita Launcher
 
-[![Download Orbita 3.6.1 APK](https://img.shields.io/badge/Download_APK-3.6.1_%C2%B7_1.13_MB-77e5ce?style=for-the-badge)](https://github.com/1Antonio1l/Orbita-Launcher/releases/download/v3.6.1/Orbita-3.6.1.apk)
+[![Download Orbita 3.6.2 APK](https://img.shields.io/badge/Download_APK-3.6.2_%C2%B7_1.44_MB-77e5ce?style=for-the-badge)](https://github.com/1Antonio1l/Orbita-Launcher/releases/download/v3.6.2/Orbita-3.6.2.apk)
 
 [![Total downloads](https://img.shields.io/github/downloads/1Antonio1l/Orbita-Launcher/total?label=Total%20downloads&style=flat-square&color=76e5ce)](https://github.com/1Antonio1l/Orbita-Launcher/releases)
 
-**[Download the signed APK](https://github.com/1Antonio1l/Orbita-Launcher/releases/download/v3.6.1/Orbita-3.6.1.apk)** · [Watch the trailer](https://github.com/1Antonio1l/Orbita-Launcher/releases/download/v3.6.0/Orbita-Trailer.mp4) · [Discussions](https://github.com/1Antonio1l/Orbita-Launcher/discussions)
+**[Download the signed APK](https://github.com/1Antonio1l/Orbita-Launcher/releases/download/v3.6.2/Orbita-3.6.2.apk)** · [Watch the trailer](https://github.com/1Antonio1l/Orbita-Launcher/releases/download/v3.6.0/Orbita-Trailer.mp4) · [Discussions](https://github.com/1Antonio1l/Orbita-Launcher/discussions)
 
 ![Orbita for Android TV and Google TV — Lightweight by design. Powerful by nature.](Orbita.png)
 
@@ -14,11 +14,11 @@ Orbita brings your favorite apps, unfinished shows and music controls together o
 
 ## Why Orbita?
 
-**A 1.13 MB download. A Home screen built around your remote.**
+**A 1.44 MB download. A Home screen built around your remote.**
 
 - **One press from favorites to all apps.** Pin the apps you use every day. Press Down from your favorites to reach everything else.
 - **Keep the music playing.** Expand Dynamic Island to pause or skip a track while you browse. Return to an unfinished show from Continue watching. Both features work with compatible apps.
-- **Three distinct looks, one familiar layout.** Switch from Aurora’s mint highlights to Cinema’s warm gold or Glass’s translucent panels. Your controls stay where you know them.
+- **Three distinct looks, one familiar layout.** Switch from Aurora’s mint highlights to Cinema’s warm gold or Glass’s clear edges and translucent panels. Your controls stay where you know them.
 - **Ready in your language.** Orbita follows your TV’s language across 22 supported languages. You can try it before changing your default Home.
 
 ## Choose a theme
@@ -31,14 +31,15 @@ Open **Settings → Appearance → Theme**. Preview the options with the remote 
 | --- | --- | --- |
 | Aurora | Rounded navy panels and a mint highlight | A colorful Home with a clear focus indicator |
 | Cinema | Dark panels, tighter corners and warm gold highlights | A subdued interface in a dim room |
-| Glass | Translucent panels, light edges and a pale highlight | Seeing the wallpaper through menus |
+| Glass | Clear light edges, translucent panels and sharp original app artwork | Seeing the wallpaper through menus |
 
 ## Make it yours
 
-- **Aurora, Cinema and Glass** — Choose a theme, set a wallpaper and adjust motion.
+- **Aurora, Cinema and Glass** — Choose a theme, set a wallpaper and adjust motion. Glass preserves original app artwork, with a transparent shell that stays visible while navigating. Artwork resolution adapts to the TV interface and available resources.
+- **Wallpaper rotation** — Rotate an individual collection or the entire gallery. Choosing a single photo makes it static.
 - **Favorites** — Pick your apps and press Down to open All Apps.
 - **Continue watching** — Resume content from apps that share playback information with Android TV.
-- **Dynamic Island** — Control compatible background music sessions from Home.
+- **Dynamic Island** — Control compatible music sessions from Home. Optionally show a brief track-change banner in compatible apps. The compact Home-style pill slides down from the top and up again, with animated music bars and available embedded or local/cache cover art. A disc is shown if artwork is unavailable. Improved handling of incomplete or delayed track metadata; ambiguous sessions and reported video remain excluded. Selecting Other apps opens the required Android permission screen directly when access is missing; declining keeps your existing mode. Apps that do not report video playback accurately may still show the banner over video.
 - **Weather** — See local conditions and the forecast. Data from [Open-Meteo](https://open-meteo.com/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - **22 languages** — Orbita follows the TV language and falls back to English.
 
@@ -46,7 +47,7 @@ The trailer and theme previews are promotional recreations. Available features a
 
 ## Install on your TV
 
-[**Download Orbita-3.6.1.apk**](https://github.com/1Antonio1l/Orbita-Launcher/releases/download/v3.6.1/Orbita-3.6.1.apk) on your phone or computer. Choose the APK, not the ZIP or TAR archives.
+[**Download Orbita-3.6.2.apk**](https://github.com/1Antonio1l/Orbita-Launcher/releases/download/v3.6.2/Orbita-3.6.2.apk) on your phone or computer. Choose the APK, not the ZIP or TAR archives.
 
 ### Option 1 — Send the APK from your phone (recommended)
 
@@ -55,53 +56,57 @@ The trailer and theme previews are promotional recreations. Available features a
    - **Android TV, Google TV and Android phones** — [Send files to TV - File share on Google Play](https://play.google.com/store/apps/details?id=com.wisdomlogix.send.files.tv.fileshare)
    - **iPhone and iPad** — [Send files to Android TV on the App Store](https://apps.apple.com/app/id6723898949)
 3. Open the app on your TV and choose **Receive** if prompted.
-4. Open the app on your phone, select **Orbita-3.6.1.apk** from **Downloads**, then choose your TV. On iPhone, look in **Files → Downloads**.
+4. Open the app on your phone, select **Orbita-3.6.2.apk** from **Downloads**, then choose your TV. On iPhone, look in **Files → Downloads**.
 
 The transfer app is optional. If the app is unavailable or you can’t select the APK, use USB instead.
 
 ### Option 2 — Transfer by USB (alternative)
 
-Copy **Orbita-3.6.1.apk** from your computer to a USB drive, then plug the drive into your TV.
+Copy **Orbita-3.6.2.apk** from your computer to a USB drive, then plug the drive into your TV.
 
 ### Finish installation on your TV
 
-1. Open a file manager and find **Orbita-3.6.1.apk** in the transfer app’s receiving folder or on the USB drive.
+1. Open a file manager and find **Orbita-3.6.2.apk** in the transfer app’s receiving folder or on the USB drive.
 2. Select the APK and choose **Install**. If prompted, allow that file manager to install unknown apps. Turn the permission off again after installation.
 3. Open Orbita and choose your favorites. To use it as Home, open the default launcher settings if your device supports them.
 
 Android 8.0 (API 26) is the minimum OS version. Some TVs restrict launcher selection or hide permission screens. You can try Orbita before changing your default Home.
 
-## Optional access
+## Home and optional access
 
-Only enable the features you want. Notification access lets Orbita find media sessions and can expose other notifications. Accessibility enables Home button handling and the system power menu on supported devices. Location may be needed for Wi-Fi details. You can review or revoke access in Android settings.
+Choose Orbita as your default Home app in Android settings where available. The separate **Intercept Home button** switch explains the optional override rather than changing your default Home choice. If pressing Home already opens Orbita, leave it off unless an additional return path is needed. The factory launcher stays installed.
+
+On the supported Xiaomi Android 14 profile (MiTV-MZTU0), the faster system-Home return uses a direct event only after an informed opt-in. If you have enabled **Intercept Home button** in an older Orbita version, open **Settings → Default Home screen**, turn that switch off and on after reading its short warning. Turning it on is your opt-in; there is no separate popup. The direct mode does not delay a recognized Home request for extra window inspection, but a delayed system event can rarely bring Orbita in front of another app. If that happens, turn off the Home interception option. Other models and firmware use the existing supported routes; not every TV exposes the same Home or source selector. There is no universal firmware compatibility claim.
+
+Only enable the features you want. Notification access lets Orbita work with compatible media sessions and Android may expose other notifications to the listener. Accessibility grants access to windows; Orbita uses Home and input-selector identity for this feature, not app text or images. Other buttons are not remapped by Home interception. Location may be needed for Wi-Fi details. Dynamic Island in compatible apps uses the optional permissions described in the app. You can revoke access in Android settings.
 
 ## Troubleshooting
 
 <details>
 <summary>Why is a show missing from Continue watching?</summary>
 
-Check TV content access in Orbita settings. A streaming app can keep its own viewing history without sharing it with Android TV. In that case, resume from inside the app. Support can vary even between versions of the same app.
+Check the **Continue Watching** setting in Orbita. A streaming app can keep its own viewing history without sharing it with Android TV. In that case, resume from inside the app. Support can vary even between versions of the same app.
 
 </details>
 
 <details>
 <summary>How do I get music controls on Home?</summary>
 
-Enable the music widget in Orbita settings and grant notification access if you are comfortable with it. Start music in a compatible player, then return Home while playback continues. A video that stops when you leave its app will not appear as a music session. Some TV boxes hide the Android notification access screen.
+Enable the music widget or Dynamic Island in Orbita settings and grant notification access if you are comfortable with it. Start music in a compatible player, then return Home while playback continues. A video that stops when you leave its app will not appear as a music session. Some TV boxes hide the Android notification access screen.
 
 </details>
 
 <details>
 <summary>What if the Home button still opens the factory launcher?</summary>
 
-Check the default Home settings. On devices that restrict the Home button, review the optional accessibility feature in Orbita. Keep the factory launcher installed. To switch back, turn off Orbita’s Home shortcut and select your previous launcher where available.
+Check the default Home settings. On devices that restrict Home, review the optional **Intercept Home button** feature in Orbita. Existing users on the supported Xiaomi Android 14 profile who have not yet opted in should re-enable the switch once after reading the direct-mode warning as described above. An existing informed direct-mode choice is kept when updating. Keep the factory launcher installed. To switch back, turn interception off and select the previous launcher in Android settings where available.
 
 </details>
 
 <details>
 <summary>How do I reduce motion or change the wallpaper?</summary>
 
-Open **Settings → Appearance**. You can reduce animations or change the wallpaper. The shortest wallpaper rotation interval is two minutes. Your TV controls sleep and standby separately.
+Open **Settings → Appearance**. You can reduce animations or change the wallpaper. Choose rotation within a collection or across the entire gallery, or choose one static photo. The shortest wallpaper rotation interval is two minutes. Your TV controls sleep and standby separately.
 
 </details>
 
@@ -113,12 +118,16 @@ Orbita follows your TV language. The 22 language resources cover Arabic, Czech, 
 
 Install a newer signed APK over your existing installation to keep your setup. To [report an issue](https://github.com/1Antonio1l/Orbita-Launcher/issues/new), include your TV model, Android version, Orbita version and steps to reproduce it. Remove personal information from screenshots before posting.
 
-**Version** 3.6.1 · **Build** 30614 · **Package** `it.orbita.launcher`
+**Version** 3.6.2 · **Build** 30774 · **Package** `it.orbita.launcher`
 
 APK SHA-256
 
 ```
-a840a92147412242584cb3e04489954c42d7b29ea938520714dd6c7d763beb58
+e84137001e0492f6451d33085d27d3af049c12378f482af1cbbf261fda420927
 ```
 
-This repository distributes the Android app as a signed APK. The application source code is private.
+## Open components and licensing
+
+Two independent components are available in [open-components](open-components/): a notification-access status utility and a switch styling helper. They are licensed under the [MIT License](open-components/LICENSE), copyright © 2026 1Antonio1l. The license applies only to the material in that folder, not the full app.
+
+Orbita is distributed as a signed APK. The launcher source, Home mapping, application core, renderer, other optimizations, graphics and signing materials remain private. The open components cannot build a complete Orbita launcher.
