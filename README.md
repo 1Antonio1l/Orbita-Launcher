@@ -1,6 +1,6 @@
 # Orbita Launcher
 
-[![Download Orbita 3.6.3 APK](https://img.shields.io/badge/Download_APK-3.6.3_%C2%B7_1.32_MB-77e5ce?style=for-the-badge)](https://github.com/1Antonio1l/Orbita-Launcher/releases/latest)
+[![Download Orbita 3.6.3 APK](https://img.shields.io/badge/Download_APK-3.6.3_%C2%B7_1.26_MB-77e5ce?style=for-the-badge)](https://github.com/1Antonio1l/Orbita-Launcher/releases/latest)
 
 [![Total downloads](https://img.shields.io/github/downloads/1Antonio1l/Orbita-Launcher/total?label=Total%20downloads&style=flat-square&color=76e5ce)](https://github.com/1Antonio1l/Orbita-Launcher/releases)
 
@@ -14,7 +14,7 @@ Orbita brings your favorite apps, unfinished shows and music controls together o
 
 ## Why Orbita?
 
-**A 1.32 MB download, 8.1% smaller than version 3.6.2. A Home screen built around your remote.**
+**A 1.26 MB download, 8.1% smaller than version 3.6.2. A Home screen built around your remote.**
 
 - **One press from favorites to all apps.** Pin the apps you use every day. Press Down from your favorites to reach everything else.
 - **Keep the music playing.** Expand Dynamic Island to pause or skip a track while you browse. Return to an unfinished show from Continue watching. Both features work with compatible apps.
