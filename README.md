@@ -121,12 +121,12 @@ Open **Settings → Check for updates** for a manual check, or leave automatic c
 
 If you are upgrading from a version before 3.6.4, install the newer signed APK over your existing installation once to get this feature and keep your setup. To [report an issue](https://github.com/1Antonio1l/Orbita-Launcher/issues/new), include your TV model, Android version, Orbita version and steps to reproduce it. Remove personal information from screenshots before posting.
 
-**Version** 3.6.4 · **Build** 30825 · **Package** `it.orbita.launcher`
+**Version** 3.6.4 · **Build** 30827 · **Package** `it.orbita.launcher`
 
 APK SHA-256
 
 ```
-7c539dfad3277ad37c21cbb9d7b141e96f54d0d4a8b2efd1908f59272cef7553
+7eb099de3027fbee5103c8118e2c43abb70cd081528e08dc36099c6a70fadb87
 ```
 
 ## Open components and licensing
