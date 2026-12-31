@@ -1,6 +1,6 @@
 # Orbita Launcher
 
-[![Download Orbita 3.6.3 APK](https://img.shields.io/badge/Download_APK-3.6.3_%C2%B7_1.26_MB-77e5ce?style=for-the-badge)](https://github.com/1Antonio1l/Orbita-Launcher/releases/latest)
+[![Download Orbita 3.6.4 APK](https://img.shields.io/badge/Download_APK-3.6.4_%C2%B7_1.27_MiB-77e5ce?style=for-the-badge)](https://github.com/1Antonio1l/Orbita-Launcher/releases/latest)
 
 [![Release asset downloads](https://badgen.net/github/assets-dl/1Antonio1l/Orbita-Launcher/total?label=Release%20asset%20downloads&color=76e5ce&style=flat)](https://github.com/1Antonio1l/Orbita-Launcher/releases)
 
@@ -10,13 +10,14 @@
 
 Orbita brings your favorite apps, unfinished shows and music controls together on one Home screen for Android TV and Google TV.
 
-[Why Orbita?](#why-orbita) · [Installation](#install-on-your-tv) · [Troubleshooting](#troubleshooting) · [Languages](#languages)
+[Why Orbita?](#why-orbita) · [Installation](#install-on-your-tv) · [Troubleshooting](#troubleshooting) · [Languages](#languages) · [Updates](#updates-and-support)
 
 ## Why Orbita?
 
-**A 1.26 MB download, 8.1% smaller than version 3.6.2. A Home screen built around your remote.**
+**A 1.27 MiB download (1.33 MB), virtually the same size as version 3.6.3. A Home screen built around your remote.**
 
 - **One press from favorites to all apps.** Pin the apps you use every day. Press Down from your favorites to reach everything else.
+- **Built-in update checks.** Orbita can check for stable updates automatically while it is active and display an update indicator on Home. Download and installation are always your choice.
 - **Keep the music playing.** Expand Dynamic Island to pause or skip a track while you browse. Return to an unfinished show from Continue watching. Both features work with compatible apps.
 - **Three distinct looks, one familiar layout.** Switch from Aurora’s mint highlights to Cinema’s warm gold or Glass’s clear edges and translucent panels. Your controls stay where you know them.
 - **Ready in your language.** Orbita follows your TV’s language across 22 supported languages. You can try it before changing your default Home.
@@ -36,8 +37,8 @@ Open **Settings → Appearance → Theme**. Preview the options with the remote 
 ## Make it yours
 
 - **Aurora, Cinema and Glass** — Choose a theme, set a wallpaper and adjust motion. Glass preserves original app artwork, with a transparent shell that stays visible while navigating. Artwork resolution adapts to the TV interface and available resources.
-- **Wallpaper rotation** — Rotate an individual collection or the entire gallery. Choosing a single photo makes it static.
-- **Favorites** — Pick your apps and press Down to open All Apps.
+- **42 gallery wallpapers and rotation** — Preview six photos in each of seven collections. Rotate a collection or the entire gallery. Choosing a single photo makes it static. Full-size photos follow the display resolution up to 1080p; miniature previews are optimized separately.
+- **Favorites** — Pick your apps, replace favorites with an animated Home transition, and press Down to open All Apps.
 - **Continue watching** — Resume content from apps that share playback information with Android TV. Remove all is offered only when more than one item is available.
 - **Dynamic Island** — Control compatible music sessions from Home. Optionally show a brief track-change banner in compatible apps. The compact Home-style pill slides down from the top and up again, with animated music bars and available embedded or local/cache cover art. A disc is shown if artwork is unavailable. In the expanded Home panel, Orbita avoids a premature placeholder while compatible artwork is arriving. Improved handling of incomplete or delayed track metadata; ambiguous sessions and reported video remain excluded. Selecting Other apps opens the required Android permission screen directly when access is missing; declining keeps your existing mode. Apps that do not report video playback accurately may still show the banner over video.
 - **Weather** — See local conditions and the forecast. Data from [Open-Meteo](https://open-meteo.com/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
@@ -47,7 +48,7 @@ The trailer and theme previews are promotional recreations. Available features a
 
 ## Install on your TV
 
-[**Download Orbita-3.6.3.apk**](https://github.com/1Antonio1l/Orbita-Launcher/releases/latest) on your phone or computer. Choose the APK, not the ZIP or TAR archives.
+[**Download Orbita-3.6.4.apk**](https://github.com/1Antonio1l/Orbita-Launcher/releases/latest) on your phone or computer. Choose the APK, not the ZIP or TAR archives.
 
 ### Option 1 — Send the APK from your phone (recommended)
 
@@ -56,17 +57,17 @@ The trailer and theme previews are promotional recreations. Available features a
    - **Android TV, Google TV and Android phones** — [Send files to TV - File share on Google Play](https://play.google.com/store/apps/details?id=com.wisdomlogix.send.files.tv.fileshare)
    - **iPhone and iPad** — [Send files to Android TV on the App Store](https://apps.apple.com/app/id6723898949)
 3. Open the app on your TV and choose **Receive** if prompted.
-4. Open the app on your phone, select **Orbita-3.6.3.apk** from **Downloads**, then choose your TV. On iPhone, look in **Files → Downloads**.
+4. Open the app on your phone, select **Orbita-3.6.4.apk** from **Downloads**, then choose your TV. On iPhone, look in **Files → Downloads**.
 
 The transfer app is optional. If the app is unavailable or you can’t select the APK, use USB instead.
 
 ### Option 2 — Transfer by USB (alternative)
 
-Copy **Orbita-3.6.3.apk** from your computer to a USB drive, then plug the drive into your TV.
+Copy **Orbita-3.6.4.apk** from your computer to a USB drive, then plug the drive into your TV.
 
 ### Finish installation on your TV
 
-1. Open a file manager and find **Orbita-3.6.3.apk** in the transfer app’s receiving folder or on the USB drive.
+1. Open a file manager and find **Orbita-3.6.4.apk** in the transfer app’s receiving folder or on the USB drive.
 2. Select the APK and choose **Install**. If prompted, allow that file manager to install unknown apps. Turn the permission off again after installation.
 3. Open Orbita and choose your favorites. To use it as Home, open the default launcher settings if your device supports them.
 
@@ -116,17 +117,21 @@ Orbita follows your TV language. The 22 language resources cover Arabic, Czech, 
 
 ## Updates and support
 
-Install a newer signed APK over your existing installation to keep your setup. To [report an issue](https://github.com/1Antonio1l/Orbita-Launcher/issues/new), include your TV model, Android version, Orbita version and steps to reproduce it. Remove personal information from screenshots before posting.
+Open **Settings → Check for updates** for a manual check, or leave automatic checks enabled. When a stable update is available, an indicator appears on Home. Select it or open the update settings, choose Download, then use Android’s standard installer to confirm installation. Orbita does not silently install updates. You can turn automatic checking off.
 
-**Version** 3.6.3 · **Build** 30782 · **Package** `it.orbita.launcher`
+If you are upgrading from a version before 3.6.4, install the newer signed APK over your existing installation once to get this feature and keep your setup. To [report an issue](https://github.com/1Antonio1l/Orbita-Launcher/issues/new), include your TV model, Android version, Orbita version and steps to reproduce it. Remove personal information from screenshots before posting.
+
+**Version** 3.6.4 · **Build** 30825 · **Package** `it.orbita.launcher`
 
 APK SHA-256
 
 ```
-701c1ca7ab3379e493083c257cba12e970b38d7aba08de6c89c71913d194939a
+7c539dfad3277ad37c21cbb9d7b141e96f54d0d4a8b2efd1908f59272cef7553
 ```
 
 ## Open components and licensing
+
+Wallpaper source and license credits are included in the APK at `assets/credits/wallpapers.txt`.
 
 Two independent components are available in [open-components](open-components/): a notification-access status utility and a switch styling helper. They are licensed under the [MIT License](open-components/LICENSE), copyright © 2026 1Antonio1l. The license applies only to the material in that folder, not the full app.
 
