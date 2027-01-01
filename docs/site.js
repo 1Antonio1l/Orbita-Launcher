@@ -77,20 +77,20 @@ if(it!==(document.documentElement.lang==='it')){
     "Torna ai download ↑"
   ],
   "headline": [
-    "Your TV, your way.",
-    "La tua TV, a modo tuo."
+    "Lightweight by design.\nPowerful by nature.",
+    "Leggero per design.\nPotente per natura."
   ],
   "lead": [
-    "Find your apps and shows on Home. Control music with Dynamic Island.",
-    "Ritrova app e serie sulla Home. Controlla la musica con Dynamic Island."
+    "A launcher under 1 MB with Dynamic Island and adaptive wallpapers.",
+    "Un launcher sotto 1 MB con Dynamic Island e sfondi che si adattano alle tue app."
   ],
   "auto": [
-    "Orbita checks for updates automatically.",
-    "Orbita cerca gli aggiornamenti in automatico."
+    "Install once. Update from your couch.",
+    "Installalo una volta. Aggiornalo dal divano."
   ],
   "install": [
-    "Install them right on your TV.",
-    "Installali direttamente dalla TV."
+    "Orbita checks for updates automatically. Install them right from the launcher with your remote. No Play Store required.",
+    "Orbita trova gli aggiornamenti in automatico. Li installi dal launcher con il telecomando, senza passare dal Play Store."
   ],
   "hint": [
     "For Accessibility, cancel the installation prompt in Downloader. After installing with ADB TV, enable the service in your TV settings.",
