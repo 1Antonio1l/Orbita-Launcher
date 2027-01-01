@@ -26,7 +26,7 @@ Orbita is a lightweight Home screen for Android TV and Google TV. Pin your favor
 
 ![Aurora, Cinema and Glass theme previews](themes.png)
 
-With **Orbita Ambient**, the upcoming themes pair Aurora with waves of mint light, Cinema with a warm projector beam and Glass with cool reflections. Your own photos stay unchanged.
+With **Orbita Ambient**, the themes pair Aurora with waves of mint light, Cinema with a warm projector beam and Glass with cool reflections. Your own photos stay unchanged.
 
 Open **Settings → Appearance → Theme**. Use the arrow keys to preview each theme on Home and in the menu together. Press **OK** to save your choice or **Back** to restore the previous theme.
 
@@ -40,7 +40,7 @@ The two arcs in Orbita’s “O” rotate when you return with **Home** and abou
 
 Weather data from [Open-Meteo](https://open-meteo.com/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-The images preview the upcoming theme designs. Available features and system menus vary by device, firmware and app.
+The images are illustrations of the three themes. Available features and system menus vary by device, firmware and app.
 
 ## Install on your TV
 

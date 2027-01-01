@@ -62,9 +62,9 @@ function selectFiles(release){
  return {urls,v};
 }
 el('service').focus();
-// Five retired APKs, versions 3.6.0 through 3.6.4, counted before archival.
+// 132 downloads through 3.6.4 and 10 for the original 3.6.5 launcher before replacement.
 async function apkTotal(){
- let total=132;
+ let total=142;
  for(let page=1; ; page++){
   const res=await fetch('https://api.github.com/repos/'+repo+'/releases?per_page=100&page='+page,{cache:'no-store'});
   if(!res.ok)throw Error();
