@@ -257,3 +257,23 @@ if('IntersectionObserver' in window){
   if(node.getBoundingClientRect().top>=innerHeight)arrivals.observe(node);
  });
 }
+
+// Keep the feature explanation near the downloads, without duplicating it below.
+{
+ const hint=el('hint'), oldGuide=el('guide')?.closest('.guide'), setup=el('setup');
+ if(hint && oldGuide && setup){
+  const purpose=document.createElement('p');
+  purpose.id='companionPurpose';
+  purpose.className='hint';
+  purpose.style.lineHeight='1.5';
+  const heading=document.createElement('strong');
+  heading.style.color='#f5fbff';
+  heading.style.fontWeight='700';
+  heading.textContent=it?'A cosa serve Orbita Accessibility?':'What is Orbita Accessibility for?';
+  const description=document.createTextNode(it?' Gestisce la mappatura del tasto Home e i comandi di spegnimento sui televisori compatibili, previa autorizzazione nelle impostazioni di accessibilità della TV.':' It handles Home-button mapping and power controls on compatible TVs, subject to authorization in the TV’s accessibility settings.');
+  purpose.append(heading,description);
+  hint.after(purpose);
+  oldGuide.replaceChildren(setup);
+  oldGuide.classList.remove('guide');
+ }
+}
