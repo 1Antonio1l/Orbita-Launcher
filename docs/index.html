@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://1antonio1l.github.io/Orbita-Launcher/">
 <meta property="og:image" content="https://1antonio1l.github.io/Orbita-Launcher/Orbita.png">
-<link rel="stylesheet" href="site.css?v=home4">
+<link rel="stylesheet" href="site.css?v=orbita5">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
@@ -31,21 +31,23 @@
 </head>
 <body>
 <main id="download">
-<header><h1><svg viewBox="10 10 76 76" fill="none" aria-hidden="true"><path fill="none" stroke="#82f2df" stroke-width="8" stroke-linecap="round" d="M75.58 39.04 A29 29 0 0 1 25.78 66.64"/><path fill="none" stroke="#43aac5" stroke-width="8" stroke-linecap="round" d="M19.63 54.03 A29 29 0 0 1 57.44 20.58"/><circle cx="77" cy="19" r="4" fill="#f5faff"/></svg>Orbita Launcher</h1><small>Android TV &amp; Google TV · Android 8.0+</small></header>
-<h2 id="title">Download both APKs</h2>
-<div class="apk-info">
-<p><strong>Orbita Accessibility</strong> <span id="intro">handles Home button mapping and power controls. Cancel the installation prompt, keep the APK and install it through ADB. Then enable the service in your TV settings.</span></p>
-<p><strong>Orbita Launcher</strong> <span id="info">is your new Home screen with favorite apps, music and Continue watching. You can install it directly.</span></p>
-<p id="fallback" hidden role="status"></p>
+<header><h1><svg viewBox="10 10 76 76" fill="none" aria-hidden="true"><path fill="none" stroke="#82f2df" stroke-width="8" stroke-linecap="round" d="M75.58 39.04 A29 29 0 0 1 25.78 66.64"/><path fill="none" stroke="#43aac5" stroke-width="8" stroke-linecap="round" d="M19.63 54.03 A29 29 0 0 1 57.44 20.58"/><circle cx="77" cy="19" r="4" fill="#f5faff"/></svg>Orbita Launcher</h1><nav class="headlinks"><a href="https://github.com/1Antonio1l/Orbita-Launcher">GitHub ↗</a><a id="lang" href="it/">Italiano</a></nav></header>
+<div class="topline">Android TV &amp; Google TV · Android 8.0+</div>
+<div class="hero">
+<div><h2 id="headline">Your TV, your way.</h2>
+<p><span id="lead">Apps, music and shows on one Home screen.</span> <strong id="auto">Orbita checks for updates automatically.</strong> <span id="install">Install them right on your TV.</span></p></div>
+<div class="code"><span>Downloader · AFTVnews</span><strong>6084015</strong></div>
 </div>
+<div class="install"><h3 id="title">Download both APKs</h3><a id="help" href="https://github.com/1Antonio1l/Orbita-Launcher/blob/main/GUIDE.md">Setup guide ↗</a></div>
 <div class="pair">
-<a id="service" href="https://github.com/1Antonio1l/Orbita-Launcher/releases/latest">↓ Orbita Accessibility<span id="one">01 · Install with ADB TV</span></a>
-<a id="launcher" href="https://github.com/1Antonio1l/Orbita-Launcher/releases/latest">↓ Orbita Launcher<span id="two">02 · Install directly</span></a>
+<a id="service" href="https://github.com/1Antonio1l/Orbita-Launcher/releases/latest"><div><em>01</em>Orbita Accessibility<i aria-hidden="true">↓</i></div><span id="intro">Handles the Home button and power controls.</span><small id="one">Save the file and install it with ADB TV.</small></a>
+<a id="launcher" href="https://github.com/1Antonio1l/Orbita-Launcher/releases/latest"><div><em>02</em>Orbita Launcher<i aria-hidden="true">↓</i></div><span id="info">Your new TV Home screen.</span><small id="two">Install the APK directly.</small></a>
 </div>
-<nav><a id="help" href="https://github.com/1Antonio1l/Orbita-Launcher/blob/main/GUIDE.md">Setup guide</a><a href="https://github.com/1Antonio1l/Orbita-Launcher">GitHub ↗</a><a id="more" href="#look">Explore Orbita ↓</a><a id="lang" href="it/">Italiano</a></nav>
+<p class="hint" id="hint">For Accessibility, cancel the installation prompt in Downloader. After installing with ADB TV, enable the service in your TV settings.</p>
+<p id="fallback" hidden role="status"></p>
 <small id="stats" hidden aria-live="polite"></small>
 <img id="look" tabindex="-1" src="Orbita.png" width="1440" height="720" alt="Orbita Launcher · Aurora, Cinema, Glass">
-<section style="margin-top:0;padding-top:0;border:0">
+<section class="home">
 <h2 id="homeTitle">The Orbita Home screen</h2>
 <img id="homeDemo" src="home-en.png?v=home4" width="1672" height="941" alt="Orbita Home demo with Beyond the Peaks in Continue watching, music and favorite apps">
 <div class="columns"><div><h3 id="apps">Your apps, one click away</h3><p id="appText">Pin favorites to Home. Press Down to browse all apps or resume a show from an app that shares your progress with Android TV.</p></div>
@@ -56,12 +58,12 @@
 <h2 id="themes">Three ways to light up Home</h2>
 <p id="ambient">Choose Aurora’s mint waves, Cinema’s warm light or the cool reflections of Glass. As you move between apps, Orbita Ambient picks up the color of each icon. You can also use your own photos.</p>
 </section>
-<section>
+<section class="guide">
 <small class="eyebrow">DOWNLOADER · 6084015</small>
 <h2 id="guide">What does Orbita Accessibility do?</h2><p id="serviceText">Orbita Accessibility handles Home button mapping and power controls. Install it through ADB, then enable it in your TV’s Accessibility settings. If Home still opens the original launcher, enable Home button interception in Orbita’s Home screen settings.</p>
 <a id="setup" href="https://github.com/1Antonio1l/Orbita-Launcher/blob/main/GUIDE.md">Read the installation guide →</a>
 </section>
 <footer><a id="project" href="https://github.com/1Antonio1l/Orbita-Launcher">Official Orbita Launcher repository on GitHub ↗</a><a id="back" href="#download">Back to downloads ↑</a></footer>
 </main>
-<script src="site.js?v=home4"></script>
+<script src="site.js?v=orbita5"></script>
 </body></html>

@@ -7,7 +7,100 @@ if(it!==(document.documentElement.lang==='it')){
  const demo=el('homeDemo');
  demo.src=demo.src.replace(/home-(en|it)\.png/,it?'home-it.png':'home-en.png');
  demo.alt=["Orbita Home demo with Beyond the Peaks in Continue watching, music and favorite apps", "Home dimostrativa di Orbita con Oltre le vette in Continua a guardare, musica e app preferite"][it?1:0];
- const local={"homeTitle": ["The Orbita Home screen", "La Home di Orbita"], "title": ["Download both APKs", "Scarica entrambi gli APK"], "intro": ["handles Home button mapping and power controls. Cancel the installation prompt, keep the APK and install it through ADB. Then enable the service in your TV settings.", "gestisce la mappatura del tasto Home e i comandi di spegnimento. Annulla la richiesta di installazione, conserva il file e installalo tramite ADB. Poi attiva il servizio nelle impostazioni della TV."], "info": ["is your new Home screen with favorite apps, music and Continue watching. You can install it directly.", "è la nuova schermata Home con le app preferite, la musica e «Continua a guardare». Puoi installarlo direttamente."], "one": ["01 · Install with ADB TV", "01 · Installa con ADB TV"], "two": ["02 · Install directly", "02 · Installa direttamente"], "help": ["Setup guide", "Guida all’installazione"], "more": ["Explore Orbita ↓", "Scopri Orbita ↓"], "themes": ["Three ways to light up Home", "Tre modi per illuminare la Home"], "ambient": ["Choose Aurora’s mint waves, Cinema’s warm light or the cool reflections of Glass. As you move between apps, Orbita Ambient picks up the color of each icon. You can also use your own photos.", "Scegli le onde verde menta di Aurora, la luce calda di Cinema o i riflessi freddi di Glass. Quando passi da un’app all’altra, Orbita Ambient riprende il colore delle icone. Puoi anche usare le tue foto."], "apps": ["Your apps, one click away", "Le tue app a portata di telecomando"], "appText": ["Pin favorites to Home. Press Down to browse all apps or resume a show from an app that shares your progress with Android TV.", "Fissa le app preferite sulla Home. Premi Giù per vedere tutte le app o riprendi una serie da dove eri rimasto con i servizi che condividono i progressi con Android TV."], "music": ["Music on Home", "La musica sulla Home"], "musicText": ["Expand Dynamic Island to pause the music or skip a track without opening your player. Works with compatible music apps.", "Espandi Dynamic Island per mettere in pausa la musica o cambiare brano senza aprire il lettore. Funziona con le app musicali compatibili."], "guide": ["What does Orbita Accessibility do?", "A cosa serve Orbita Accessibility?"], "serviceText": ["Orbita Accessibility handles Home button mapping and power controls. Install it through ADB, then enable it in your TV’s Accessibility settings. If Home still opens the original launcher, enable Home button interception in Orbita’s Home screen settings.", "Orbita Accessibility gestisce la mappatura del tasto Home e i comandi di spegnimento. Installalo tramite ADB e attivalo nelle impostazioni di accessibilità della TV. Se il tasto Home apre ancora il launcher originale, in Orbita vai su Impostazioni → Schermata Home e attiva Intercetta tasto Home."], "setup": ["Read the installation guide →", "Leggi la guida all’installazione →"], "project": ["Official Orbita Launcher repository on GitHub ↗", "Progetto ufficiale di Orbita Launcher su GitHub ↗"], "back": ["Back to downloads ↑", "Torna ai download ↑"]};
+ const local={
+  "homeTitle": [
+    "The Orbita Home screen",
+    "La Home di Orbita"
+  ],
+  "title": [
+    "Download both APKs",
+    "Scarica entrambi gli APK"
+  ],
+  "intro": [
+    "Handles the Home button and power controls.",
+    "Gestisce il tasto Home e lo spegnimento."
+  ],
+  "info": [
+    "Your new TV Home screen.",
+    "È la nuova schermata Home della TV."
+  ],
+  "one": [
+    "Save the file and install it with ADB TV.",
+    "Conserva il file e installalo con ADB TV."
+  ],
+  "two": [
+    "Install the APK directly.",
+    "Installa direttamente l’APK."
+  ],
+  "help": [
+    "Setup guide ↗",
+    "Guida all’installazione ↗"
+  ],
+  "themes": [
+    "Three ways to light up Home",
+    "Tre modi per illuminare la Home"
+  ],
+  "ambient": [
+    "Choose Aurora’s mint waves, Cinema’s warm light or the cool reflections of Glass. As you move between apps, Orbita Ambient picks up the color of each icon. You can also use your own photos.",
+    "Scegli le onde verde menta di Aurora, la luce calda di Cinema o i riflessi freddi di Glass. Quando passi da un’app all’altra, Orbita Ambient riprende il colore delle icone. Puoi anche usare le tue foto."
+  ],
+  "apps": [
+    "Your apps, one click away",
+    "Le tue app a portata di telecomando"
+  ],
+  "appText": [
+    "Pin favorites to Home. Press Down to browse all apps or resume a show from an app that shares your progress with Android TV.",
+    "Fissa le app preferite sulla Home. Premi Giù per vedere tutte le app o riprendi una serie da dove eri rimasto con i servizi che condividono i progressi con Android TV."
+  ],
+  "music": [
+    "Music on Home",
+    "La musica sulla Home"
+  ],
+  "musicText": [
+    "Expand Dynamic Island to pause the music or skip a track without opening your player. Works with compatible music apps.",
+    "Espandi Dynamic Island per mettere in pausa la musica o cambiare brano senza aprire il lettore. Funziona con le app musicali compatibili."
+  ],
+  "guide": [
+    "What does Orbita Accessibility do?",
+    "A cosa serve Orbita Accessibility?"
+  ],
+  "serviceText": [
+    "Orbita Accessibility handles Home button mapping and power controls. Install it through ADB, then enable it in your TV’s Accessibility settings. If Home still opens the original launcher, enable Home button interception in Orbita’s Home screen settings.",
+    "Orbita Accessibility gestisce la mappatura del tasto Home e i comandi di spegnimento. Installalo tramite ADB e attivalo nelle impostazioni di accessibilità della TV. Se il tasto Home apre ancora il launcher originale, in Orbita vai su Impostazioni → Schermata Home e attiva Intercetta tasto Home."
+  ],
+  "setup": [
+    "Read the installation guide →",
+    "Leggi la guida all’installazione →"
+  ],
+  "project": [
+    "Official Orbita Launcher repository on GitHub ↗",
+    "Progetto ufficiale di Orbita Launcher su GitHub ↗"
+  ],
+  "back": [
+    "Back to downloads ↑",
+    "Torna ai download ↑"
+  ],
+  "headline": [
+    "Your TV, your way.",
+    "La tua TV, a modo tuo."
+  ],
+  "lead": [
+    "Apps, music and shows on one Home screen.",
+    "App, musica e serie sulla stessa Home."
+  ],
+  "auto": [
+    "Orbita checks for updates automatically.",
+    "Orbita cerca gli aggiornamenti in automatico."
+  ],
+  "install": [
+    "Install them right on your TV.",
+    "Installali direttamente dalla TV."
+  ],
+  "hint": [
+    "For Accessibility, cancel the installation prompt in Downloader. After installing with ADB TV, enable the service in your TV settings.",
+    "Per Accessibility annulla l’installazione proposta da Downloader. Dopo l’installazione con ADB TV, attiva il servizio nelle impostazioni della TV."
+  ]
+};
  for(const k of Object.keys(local))el(k).textContent=local[k][it?1:0];
  el('help').href=el('setup').href=el('help').href.replace(/GUID[EA].md$/,it?'GUIDA.md':'GUIDE.md');
  el('lang').textContent=it?'English':'Italiano';
@@ -64,9 +157,13 @@ document.addEventListener('keydown',e=>{
   if(document.activeElement!==el('look')&&!links.includes(document.activeElement)){
    el('service').focus({preventScroll:true});return;
   }
-  if(k==='ArrowDown'&&document.activeElement===el('lang')){el('look').focus();return;}
+  if(dir>0&&document.activeElement===el('launcher')){el('look').focus();return;}
+  if(dir<0&&document.activeElement===el('setup')){el('look').focus();return;}
   if(document.activeElement===el('look')){
-   if(dir<0){el('more').focus();return;}
+   if(dir<0){
+    if(el('look').getBoundingClientRect().top < -10){window.scrollBy(0,-Math.floor(innerHeight*.7));return;}
+    el('launcher').focus();return;
+   }
    if(el('setup').getBoundingClientRect().top>innerHeight){window.scrollBy(0,Math.floor(innerHeight*.7));return;}
    el('setup').focus();return;
   }
