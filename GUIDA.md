@@ -1,6 +1,6 @@
 # Orbita Accessibility
 
-[English](GUIDE.md) · [Attivazione](#3-attiva-il-servizio-sulla-tv) · [Domande frequenti](#domande-frequenti)
+[Sito ufficiale](https://1antonio1l.github.io/Orbita-Launcher/) · [English](GUIDE.md) · [Attivazione](#3-attiva-il-servizio-sulla-tv) · [Domande frequenti](#domande-frequenti)
 
 **Orbita Accessibility** gestisce le funzioni di accessibilità del launcher, dalla mappatura del tasto Home ai comandi di spegnimento. È un’app separata per evitare che problemi con i permessi interferiscano con Orbita.
 
