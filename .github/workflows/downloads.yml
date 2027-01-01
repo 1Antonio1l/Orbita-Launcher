@@ -1,0 +1,32 @@
+name: APK downloads
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '12,42 * * * *'
+  release:
+    types: [published, edited]
+permissions:
+  contents: write
+concurrency: apk-downloads
+jobs:
+  count:
+    if: github.repository == '1Antonio1l/Orbita-Launcher'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Refresh the exact APK count
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          repo="repos/$GITHUB_REPOSITORY"
+          file="$repo/contents/downloads.json"
+          # 132 through 3.6.4 plus 10 from the original 3.6.5 APK.
+          total=$(gh api --paginate "$repo/releases?per_page=100" | jq -se '[.[][] | select(.draft == false and .prerelease == false) | .assets[] | select(.state == "uploaded" and (.name|endswith(".apk"))) | .download_count] | select(length > 0) | add + 142')
+          [[ "$total" =~ ^[0-9]+$ ]]
+          current=$(gh api "$file?ref=metrics")
+          data=$(jq -r .content <<<"$current" | base64 -d)
+          old=$(jq -er .message <<<"$data")
+          if (( total <= old )); then exit 0; fi
+          next=$(jq -c --arg n "$total" '.message=$n' <<<"$data" | base64 -w0)
+          gh api --silent -X PUT "$file" -f branch=metrics -f sha="$(jq -r .sha <<<"$current")" -f message="Update APK downloads to $total" -f content="$next"
