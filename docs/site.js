@@ -89,8 +89,8 @@ if(it!==(document.documentElement.lang==='it')){
     "Installalo una volta. Aggiornalo dal divano."
   ],
   "install": [
-    "Orbita checks for updates automatically. Install them right from the launcher with your remote. No Play Store required.",
-    "Orbita trova gli aggiornamenti in automatico. Li installi dal launcher con il telecomando, senza passare dal Play Store."
+    "Orbita checks for updates automatically. Install them right from the launcher with your remote.",
+    "Orbita trova gli aggiornamenti in automatico. Con il telecomando li installi direttamente dal launcher."
   ],
   "hint": [
     "For Accessibility, cancel the installation prompt in Downloader. After installing with ADB TV, enable the service in your TV settings.",
