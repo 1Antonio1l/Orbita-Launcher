@@ -21,8 +21,8 @@ jobs:
           set -euo pipefail
           repo="repos/$GITHUB_REPOSITORY"
           file="$repo/contents/downloads.json"
-          # 132 through 3.6.4 plus 10 from the original 3.6.5 APK.
-          total=$(gh api --paginate "$repo/releases?per_page=100" | jq -se '[.[][] | select(.draft == false and .prerelease == false) | .assets[] | select(.state == "uploaded" and (.name|endswith(".apk"))) | .download_count] | select(length > 0) | add + 142')
+          # 132 through 3.6.4 plus 12 from superseded 3.6.5 launcher builds.
+          total=$(gh api --paginate "$repo/releases?per_page=100" | jq -se '[.[][] | select(.draft == false and .prerelease == false) | .assets[] | select(.state == "uploaded" and (.name|endswith(".apk"))) | .download_count] | select(length > 0) | add + 144')
           [[ "$total" =~ ^[0-9]+$ ]]
           current=$(gh api "$file?ref=metrics")
           data=$(jq -r .content <<<"$current" | base64 -d)
