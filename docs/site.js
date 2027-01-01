@@ -1,0 +1,66 @@
+
+const el=id=>document.getElementById(id);
+const langParam=new URLSearchParams(location.search).get('lang');
+const it=(langParam||(document.documentElement.lang==='it'?'it':navigator.language)||'en').startsWith('it');
+if(it!==(document.documentElement.lang==='it')){
+ document.documentElement.lang=it?'it':'en';
+ const local={"title": ["Download both APKs", "Scarica entrambi gli APK"], "intro": ["Orbita Launcher puts your favorite apps, shows and music on one Home screen for Android TV and Google TV.", "Con Orbita Launcher ritrovi app preferite, serie e musica sulla stessa schermata Home di Android TV e Google TV."], "info": ["Install the launcher directly. For Accessibility, cancel the installation prompt and keep the APK for ADB TV.", "Installa direttamente il launcher. Per Accessibility, annulla la richiesta di installazione e conserva il file per ADB TV."], "one": ["01 · Install with ADB TV", "01 · Installa con ADB TV"], "two": ["02 · Install directly", "02 · Installa direttamente"], "help": ["Setup guide", "Guida all’installazione"], "more": ["Explore Orbita ↓", "Scopri Orbita ↓"], "look": ["Three ways to light up Home", "Tre modi per illuminare la Home"], "ambient": ["Choose Aurora’s mint waves, Cinema’s warm light or the cool reflections of Glass. As you move between apps, Orbita Ambient picks up the color of each icon. You can also use your own photos.", "Scegli le onde verde menta di Aurora, la luce calda di Cinema o i riflessi freddi di Glass. Quando passi da un’app all’altra, Orbita Ambient riprende il colore delle icone. Puoi anche usare le tue foto."], "apps": ["Your apps, one click away", "Le tue app a portata di telecomando"], "appText": ["Pin favorites to Home. Press Down to browse all apps or resume a show from an app that shares your progress with Android TV.", "Fissa le app preferite sulla Home. Premi Giù per vedere tutte le app o riprendi una serie da dove eri rimasto con i servizi che condividono i progressi con Android TV."], "music": ["Music on Home", "La musica sulla Home"], "musicText": ["Expand Dynamic Island to pause the music or skip a track without opening your player. Works with compatible music apps.", "Espandi Dynamic Island per mettere in pausa la musica o cambiare brano senza aprire il lettore. Funziona con le app musicali compatibili."], "guide": ["What does Orbita Accessibility do?", "A cosa serve Orbita Accessibility?"], "serviceText": ["Orbita Accessibility handles Home button mapping and power controls. Install it through ADB, then enable it in your TV’s Accessibility settings. If Home still opens the original launcher, enable Home button interception in Orbita’s Home screen settings.", "Orbita Accessibility gestisce la mappatura del tasto Home e i comandi di spegnimento. Installalo tramite ADB e attivalo nelle impostazioni di accessibilità della TV. Se il tasto Home apre ancora il launcher originale, in Orbita vai su Impostazioni → Schermata Home e attiva Intercetta tasto Home."], "setup": ["Read the installation guide →", "Leggi la guida all’installazione →"], "project": ["Official Orbita Launcher repository on GitHub ↗", "Progetto ufficiale di Orbita Launcher su GitHub ↗"], "back": ["Back to downloads ↑", "Torna ai download ↑"]};
+ for(const k of Object.keys(local))el(k).textContent=local[k][it?1:0];
+ el('help').href=el('setup').href=el('help').href.replace(/GUID[EA].md$/,it?'GUIDA.md':'GUIDE.md');
+ el('lang').textContent=it?'English':'Italiano';
+ el('lang').href=it?'?lang=en':'?lang=it';
+ document.title=it?'Orbita Launcher per Android TV e Google TV | Download ufficiale':'Orbita Launcher for Android TV and Google TV | Official download';
+}
+const repo='1Antonio1l/Orbita-Launcher';
+function selectFiles(release){
+ if(!release||release.draft||release.prerelease||!/^v\d+\.\d+\.\d+$/.test(release.tag_name))throw Error();
+ const v=release.tag_name.slice(1);
+ const assets=release.assets.filter(a=>a.state==='uploaded'&&a.size>0);
+ const urls=['Orbita-Accessibility-'+v+'.apk','Orbita-'+v+'.apk'].map(name=>{
+  const url='https://github.com/'+repo+'/releases/download/'+release.tag_name+'/'+name;
+  if(!assets.some(a=>a.name===name&&a.browser_download_url===url))throw Error();
+  return url;
+ });
+ return {urls,v};
+}
+el('back').addEventListener('click',e=>{e.preventDefault();window.scrollTo(0,0);el('service').focus();});
+if(!location.hash)el('service').focus({preventScroll:true});
+// 132 downloads through 3.6.4 and 12 for superseded 3.6.5 launcher builds.
+async function apkTotal(){
+ let total=144;
+ for(let page=1; ; page++){
+  const res=await fetch('https://api.github.com/repos/'+repo+'/releases?per_page=100&page='+page,{cache:'no-store'});
+  if(!res.ok)throw Error();
+  const releases=await res.json();
+  if(!Array.isArray(releases)||(!releases.length&&page===1))throw Error();
+  for(const release of releases)if(!release.draft&&!release.prerelease)for(const file of release.assets)
+   if(file.state==='uploaded'&&file.name.endsWith('.apk'))total+=file.download_count;
+  if(releases.length<100)return total;
+ }
+}
+if(new URLSearchParams(location.search).get('stats')==='1'){
+ const stats=el('stats');
+ stats.hidden=false;
+ stats.textContent=it?'Conteggio download…':'Counting downloads…';
+ apkTotal().then(n=>{
+  stats.textContent=it?'Download totali degli APK · '+n+' (Launcher e Accessibility)':'Total APK downloads · '+n+' (Launcher and Accessibility)';
+ }).catch(()=>{stats.textContent=it?'Conteggio temporaneamente non disponibile':'Download count temporarily unavailable';});
+ const target=new URL(el('lang').href);target.searchParams.set('stats','1');el('lang').href=target.href;
+}
+document.addEventListener('keydown',e=>{
+ const k=e.key,links=Array.from(document.links);
+ const dir=['ArrowRight','ArrowDown'].includes(k)?1:['ArrowLeft','ArrowUp'].includes(k)?-1:0;
+ if(dir){
+  if(k==='ArrowDown'&&document.activeElement===el('lang')){el('look').focus();return;}
+  if(document.activeElement===el('look')){
+   if(dir<0){el('more').focus();return;}
+   if(el('setup').getBoundingClientRect().top>innerHeight){window.scrollBy(0,Math.floor(innerHeight*.7));return;}
+   el('setup').focus();return;
+  }
+e.preventDefault(); links[(links.indexOf(document.activeElement)+dir+links.length)%links.length].focus()}
+});
+fetch('https://api.github.com/repos/'+repo+'/releases/latest',{cache:'no-store'}).then(r=>r.json()).then(selectFiles).then(data=>{
+ el('service').href=data.urls[0];el('launcher').href=data.urls[1];
+}).catch(()=>{
+ el('info').textContent=it?'Apri la release su GitHub e cerca i due APK in Assets.':'Open the GitHub release and look for both APKs under Assets.';
+});
