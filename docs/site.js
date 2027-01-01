@@ -45,20 +45,16 @@ if(it!==(document.documentElement.lang==='it')){
     "Scegli le onde verde menta di Aurora, la luce calda di Cinema o i riflessi freddi di Glass. Quando passi da un’app all’altra, Orbita Ambient riprende il colore delle icone. Puoi anche usare le tue foto."
   ],
   "apps": [
-    "Your apps, one click away",
-    "Le tue app a portata di telecomando"
+    "Favorites",
+    "Preferiti"
   ],
   "appText": [
-    "Pin favorites to Home. Press Down to browse all apps or resume a show from an app that shares your progress with Android TV.",
-    "Fissa le app preferite sulla Home. Premi Giù per vedere tutte le app o riprendi una serie da dove eri rimasto con i servizi che condividono i progressi con Android TV."
-  ],
-  "music": [
-    "Music on Home",
-    "La musica sulla Home"
+    "Pin the apps you use most to Home. Press Down on the remote to see them all.",
+    "Fissa sulla Home le app che usi di più. Premi Giù sul telecomando per vederle tutte."
   ],
   "musicText": [
-    "Expand Dynamic Island to pause the music or skip a track without opening your player. Works with compatible music apps.",
-    "Espandi Dynamic Island per mettere in pausa la musica o cambiare brano senza aprire il lettore. Funziona con le app musicali compatibili."
+    "See what’s playing on Home. Expand the island with your remote to pause the music or skip a track in compatible apps.",
+    "Sulla Home vedi il brano in riproduzione. Espandi l’isola con il telecomando per mettere in pausa la musica o cambiare brano nelle app compatibili."
   ],
   "guide": [
     "What does Orbita Accessibility do?",
@@ -85,8 +81,8 @@ if(it!==(document.documentElement.lang==='it')){
     "La tua TV, a modo tuo."
   ],
   "lead": [
-    "Apps, music and shows on one Home screen.",
-    "App, musica e serie sulla stessa Home."
+    "Find your apps and shows on Home. Control music with Dynamic Island.",
+    "Ritrova app e serie sulla Home. Controlla la musica con Dynamic Island."
   ],
   "auto": [
     "Orbita checks for updates automatically.",
@@ -99,6 +95,14 @@ if(it!==(document.documentElement.lang==='it')){
   "hint": [
     "For Accessibility, cancel the installation prompt in Downloader. After installing with ADB TV, enable the service in your TV settings.",
     "Per Accessibility annulla l’installazione proposta da Downloader. Dopo l’installazione con ADB TV, attiva il servizio nelle impostazioni della TV."
+  ],
+  "watch": [
+    "Continue watching",
+    "Continua a guardare"
+  ],
+  "watchText": [
+    "Pick up a film or series where you left off in apps that share playback progress with Android TV.",
+    "Riprendi film e serie da dove eri rimasto nelle app che condividono i progressi con Android TV."
   ]
 };
  for(const k of Object.keys(local))el(k).textContent=local[k][it?1:0];

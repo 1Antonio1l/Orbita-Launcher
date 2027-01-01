@@ -47,8 +47,8 @@ section h2{margin:0 0 .55em}
 .eyebrow{display:block;margin-bottom:.75em;font-size:.72em}
 .columns{gap:1em}
 .columns>div,.guide{background:linear-gradient(120deg,#132c3b,#102035);border:1px solid #90c2d635;border-radius:16px;padding:1.3em}
-.columns h3{margin:0 0 .45em;font-size:1.12em}
-.columns p{margin:0;font-size:.85em}
+.columns h3,.island h3{margin:0 0 .45em;font-size:1.12em}
+.columns p,.island p{margin:0;font-size:.85em}
 .guide{padding:1.65em}
 .guide a{display:inline-block;font-size:.9em;font-weight:600}
 footer{padding-bottom:1em;border-color:#90c2d635}
@@ -58,4 +58,14 @@ footer{padding-bottom:1em;border-color:#90c2d635}
  section{margin-top:1.6em;padding-top:1.5em}
  section h2{font-size:1.55em}
  footer{margin-top:2em}
+}
+
+.island{display:grid;grid-template-columns:1.35fr 1fr;gap:1.5em;align-items:center;margin-bottom:1em;padding:1.35em;border:1px solid #78dac54a;border-radius:16px;background:radial-gradient(ellipse at 80% 75%,#205061,transparent 58%),linear-gradient(115deg,#11323c,#122238)}
+.island h3{color:#99f5de;font-size:1.4em}
+.island-art{width:100%;max-width:418px;justify-self:center;overflow:hidden;border-radius:999px;box-shadow:0 6px 18px #04122177;border:1px solid #ffffff42}
+.island-art::before{content:"";display:block;padding-top:16.55%;background:url("home-en.png?v=home4") center 3.6% / 401% auto no-repeat}
+html[lang=it] .island-art::before{background-image:url("home-it.png?v=home4")}
+@media(max-width:680px){
+ .island{grid-template-columns:1fr;padding:1em;gap:1.15em}
+ .island-art{max-width:315px;margin-bottom:.3em}
 }
