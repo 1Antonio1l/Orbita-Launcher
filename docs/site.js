@@ -178,3 +178,16 @@ fetch('https://api.github.com/repos/'+repo+'/releases/latest',{cache:'no-store'}
 }).catch(()=>{
  el('fallback').hidden=false;el('fallback').textContent=it?'Apri la release su GitHub e cerca i due APK in Assets.':'Open the GitHub release and look for both APKs under Assets.';
 });
+
+// The music preview is decorative. It never takes focus or plays audio.
+const preview=document.querySelector('.island-art');
+if(preview && 'IntersectionObserver' in window){
+ let inView=false;
+ const syncPreview=()=>preview.classList.toggle('playing',inView && !document.hidden);
+ const observer=new IntersectionObserver(entries=>{
+  inView=entries[entries.length-1].intersectionRatio>=.35;
+  syncPreview();
+ },{threshold:.35});
+ observer.observe(preview);
+ document.addEventListener('visibilitychange',syncPreview);
+}

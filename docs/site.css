@@ -5,9 +5,6 @@ svg{width:2em;vertical-align:middle;margin-right:.45em}h1{margin:0;font-size:1.5
 p{margin:0 0 1.5em;color:#c4dae3;max-width:48em}a{color:#86e7d3;text-underline-offset:.2em}
 .pair a{flex:1 1 270px;display:block;padding:1.15em;border-radius:18px;text-decoration:none;background:#173248;border:1px solid #416073;color:white;font-weight:650}
 .pair a:first-child{background:#88edcf;color:#092739;border-color:transparent}.pair span{display:block;font-size:.74em;font-weight:500;opacity:.86;margin-top:.35em}
-html.pointer a:focus{outline:none}
-html:not(.keys) a:hover,html:not(.pointer) a:focus{outline:4px solid white;outline-offset:5px}
-
 header small,.eyebrow{color:#8debd5;letter-spacing:.07em;font-weight:600}
 #stats{margin-top:1rem}
 section{margin-top:3em;border-top:1px solid #335061;padding-top:2em;scroll-margin-top:1em}
@@ -62,10 +59,58 @@ footer{padding-bottom:1em;border-color:#90c2d635}
 
 .island{display:grid;grid-template-columns:1.35fr 1fr;gap:1.5em;align-items:center;margin-bottom:1em;padding:1.35em;border:1px solid #78dac54a;border-radius:16px;background:radial-gradient(ellipse at 80% 75%,#205061,transparent 58%),linear-gradient(115deg,#11323c,#122238)}
 .island h3{color:#99f5de;font-size:1.4em}
-.island-art{width:100%;max-width:418px;justify-self:center;overflow:hidden;border-radius:999px;box-shadow:0 6px 18px #04122177;border:1px solid #ffffff42}
-.island-art::before{content:"";display:block;padding-top:16.55%;background:url("home-en.png?v=home4") center 3.6% / 401% auto no-repeat}
-html[lang=it] .island-art::before{background-image:url("home-it.png?v=home4")}
-@media(max-width:680px){
- .island{grid-template-columns:1fr;padding:1em;gap:1.15em}
- .island-art{max-width:315px;margin-bottom:.3em}
+/* Keep the preview in a fixed slot so the page never shifts. */
+.island-art{position:relative;width:100%;max-width:418px;justify-self:center;height:9.5em;font-size:clamp(15px,1.35vw,19px)}
+.player{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:86%;height:3.55em;border-radius:2em;overflow:hidden;color:#f2f7ff;background:linear-gradient(155deg,#506078,#24394c 58%,#182c41);border:1px solid #defaff47;box-shadow:inset 0 1px 2px #ffffff18,0 8px 18px #04122177}
+.song{display:flex;align-items:center;gap:.65em;padding:.43em .65em;position:relative}
+.album{flex:none;width:2.55em;height:2.55em;border-radius:50%;background:url("home-en.png?v=home4") 39.32% 4.52% / 3180% auto}
+html[lang=it] .album{background-image:url("home-it.png?v=home4")}
+.track{min-width:0;overflow:hidden;text-overflow:ellipsis;font-weight:600;white-space:nowrap;line-height:1.2;font-size:1em}
+.artist{display:block;color:#cae2f1;opacity:0;font-size:.78em;font-weight:400;height:0;overflow:hidden}
+.meter{flex:none;display:flex;align-items:center;gap:.17em;margin-left:auto;margin-right:.45em}
+.meter b{height:1em;width:.22em;background:#ff6176;border-radius:1em}
+.meter b:nth-child(odd){transform:scaleY(.5)}
+.stop{position:absolute;right:1.5em;background:#dfedf7;width:.68em;height:.68em;border-radius:.15em;opacity:0}
+.transport{opacity:0;transform:translateY(.6em);margin:.45em 1.15em 0}
+.timeline{height:3px;border-radius:4px;background:#b9cede47}
+.timeline:before{content:"";display:block;width:100%;height:100%;background:#96f6df;transform-origin:left;transform:scaleX(.37);border-radius:4px}
+.controls{margin-top:.7em;display:flex;align-items:center;justify-content:space-around}
+.controls svg{margin:0;width:1.2em;height:1.2em;fill:currentColor;box-sizing:content-box;padding:.38em .7em;border-radius:2em}
+.controls svg:nth-child(2){background:#99f5de;fill:#0a2332}
+@media(max-width:800px){
+ .island{grid-template-columns:1fr;padding:1em;gap:.55em}
+ .island-art{max-width:360px;font-size:clamp(12px,3.8vw,16px)}
 }
+@keyframes open-player{0%,20%,83%,100%{width:86%;height:3.55em;border-radius:2em}32%,71%{width:99%;height:8.5em;border-radius:1.4em}}
+@keyframes show-detail{0%,24%,80%,100%{opacity:0;transform:translateY(.6em)}33%,70%{opacity:1;transform:none}}
+@keyframes show-artist{0%,21%,82%,100%{height:0;opacity:0}32%,71%{height:1.25em;opacity:1}}
+@keyframes cover{0%,20%,83%,100%{width:2.55em;height:2.55em}32%,71%{width:3.65em;height:3.65em}}
+@keyframes hide-meter{0%,21%,82%,100%{opacity:1}28%,75%{opacity:0}}
+@keyframes beat{0%,100%{transform:scaleY(.28)}48%{transform:scaleY(1)}}
+@keyframes playback{0%{transform:scaleX(.37)}100%{transform:scaleX(.42)}}
+@media(prefers-reduced-motion:no-preference){
+ .playing .player,.playing .album,.playing .artist,.playing .transport,.playing .meter,.playing .stop,.playing .timeline:before{animation:open-player 7s cubic-bezier(.33,0,.15,1) infinite}
+ .playing .album{animation-name:cover}
+ .playing .artist{animation-name:show-artist}
+ .playing .transport,.playing .stop{animation-name:show-detail}
+ .playing .meter{animation-name:hide-meter}
+ .playing .timeline:before{animation:playback 7s linear infinite}
+ .playing .meter b{animation:beat .8s ease-in-out infinite}
+ .playing .meter b:nth-child(2){animation-delay:-.29s}
+ .playing .meter b:nth-child(3){animation-delay:-.47s}
+ .playing .meter b:nth-child(4){animation-delay:-.2s}
+ .playing .meter b:nth-child(5){animation-delay:-.64s}
+ a{transition:background-color .15s,color .15s,box-shadow .15s}
+}
+/* Remote and pointer share one visible selection. */
+a{border-radius:.6em;scroll-margin:1em}
+html.pointer a:focus{outline:none}
+html:not(.keys) a:hover,html:not(.pointer) a:focus{
+ outline:none;color:#06251f;background-color:#94f3d9;text-decoration:none;
+ box-shadow:0 0 0 .36em #94f3d9,0 0 1.4em #60edd840
+}
+html:not(.keys) .pair a:hover,html:not(.pointer) .pair a:focus{
+ color:white;box-shadow:0 0 0 3px #081521,0 0 0 6px #b1ffe9,0 0 24px #70e7d440
+}
+#look:focus{outline:0;box-shadow:0 0 0 3px #92e7d6}
+@media(forced-colors:active){html:not(.pointer) a:focus,#look:focus{outline:3px solid Highlight;outline-offset:3px}}
