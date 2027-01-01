@@ -174,3 +174,43 @@ header .arcs{transform-origin:0 0}
 }
 
 @media(forced-colors:active){.hero h2{color:CanvasText}}
+
+/* Bring the desktop Downloader finish to narrow screens, without changing its desktop layout. */
+@media(max-width:680px){
+ .hero .code{
+  --code-mobile-width:clamp(288px,calc(35vw + 156px),340px);
+  width:min(100%,var(--code-mobile-width));max-width:100%;
+  justify-content:center;white-space:nowrap;gap:8px;padding:8px 10px
+ }
+ .hero .code span{font-size:10.5px;line-height:1.12;gap:4px;white-space:nowrap}
+ .hero .code svg{width:14px;height:14px;flex:none}
+ .hero .code strong{font-size:clamp(21px,6.1vw,30px);letter-spacing:.035em;padding-left:8px}
+ .hero .code:before,.hero .code:after{
+  content:"";position:absolute;top:50%;
+  width:clamp(0px,calc((90vw - var(--code-mobile-width)) / 2 - 6px),120px);
+  height:1px;background:linear-gradient(90deg,#79ebda80,transparent);pointer-events:none
+ }
+ .hero .code:after{left:100%;margin-left:6px}
+ .hero .code:before{right:100%;margin-right:6px;transform:rotate(180deg)}
+}
+@media(max-width:360px){
+ .hero .code{--code-mobile-width:264px;gap:6px;padding:8px}
+ .hero .code span{font-size:9.5px;gap:3px}
+ .hero .code svg{width:12px;height:12px}
+ .hero .code strong{font-size:21px;padding-left:7px;letter-spacing:.025em}
+ .hero .code:before,.hero .code:after{
+  width:clamp(0px,calc((90vw - var(--code-mobile-width)) / 2 - 3px),120px);
+  opacity:.30
+ }
+ .hero .code:after{margin-left:3px}
+ .hero .code:before{margin-right:3px}
+}
+@media(max-width:300px){
+ .hero .code{--code-mobile-width:244px}
+ .hero .code span{font-size:9px}
+ .hero .code strong{font-size:19px}
+ .hero .code:before,.hero .code:after{display:none}
+}
+@media(max-width:680px) and (forced-colors:active){
+ .hero .code:before,.hero .code:after{background:CanvasText}
+}
