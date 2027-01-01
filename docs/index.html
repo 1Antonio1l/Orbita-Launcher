@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://1antonio1l.github.io/Orbita-Launcher/">
 <meta property="og:image" content="https://1antonio1l.github.io/Orbita-Launcher/Orbita.png">
-<link rel="stylesheet" href="site.css?v=orbita7">
+<link rel="stylesheet" href="site.css?v=orbita8">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
@@ -31,7 +31,7 @@
 </head>
 <body>
 <main id="download">
-<header><h1><svg viewBox="10 10 76 76" fill="none" aria-hidden="true"><path fill="none" stroke="#82f2df" stroke-width="8" stroke-linecap="round" d="M75.58 39.04 A29 29 0 0 1 25.78 66.64"/><path fill="none" stroke="#43aac5" stroke-width="8" stroke-linecap="round" d="M19.63 54.03 A29 29 0 0 1 57.44 20.58"/><circle cx="77" cy="19" r="4" fill="#f5faff"/></svg>Orbita Launcher</h1><nav class="headlinks"><a href="https://github.com/1Antonio1l/Orbita-Launcher">GitHub ↗</a><a id="lang" href="it/">Italiano</a></nav></header>
+<header><h1><svg viewBox="10 10 76 76" fill="none" aria-hidden="true"><g transform="translate(48 48)"><g class="arcs"><g transform="translate(-48 -48)"><path fill="none" stroke="#82f2df" stroke-width="8" stroke-linecap="round" d="M75.58 39.04 A29 29 0 0 1 25.78 66.64"/><path fill="none" stroke="#43aac5" stroke-width="8" stroke-linecap="round" d="M19.63 54.03 A29 29 0 0 1 57.44 20.58"/></g></g></g><circle cx="77" cy="19" r="4" fill="#f5faff"/></svg>Orbita Launcher</h1><nav class="headlinks"><a href="https://github.com/1Antonio1l/Orbita-Launcher">GitHub ↗</a><a id="lang" href="it/">Italiano</a></nav></header>
 <div class="topline">Android TV &amp; Google TV · Android 8.0+</div>
 <div class="hero">
 <div><h2 id="headline">Your TV, your way.</h2>
@@ -74,10 +74,24 @@
 <div><h3 id="watch">Continue watching</h3><p id="watchText">Pick up a film or series where you left off in apps that share playback progress with Android TV.</p></div>
 </div>
 </section>
-<section>
-<small class="eyebrow">ORBITA AMBIENT</small>
+<section id="ambient">
 <h2 id="themes">Three ways to light up Home</h2>
-<p id="ambient">Choose Aurora’s mint waves, Cinema’s warm light or the cool reflections of Glass. As you move between apps, Orbita Ambient picks up the color of each icon. You can also use your own photos.</p>
+<p id="ambientText">Orbita Ambient picks up the color of the app you highlight. Choose a theme to preview its lighting.</p>
+<div class="lights" data-mode="0">
+  <div class="wall show" aria-hidden="true"></div>
+  <div class="wall" aria-hidden="true"></div>
+  <div class="wall" aria-hidden="true"></div>
+  <div class="symbol"><svg viewBox="10 10 76 76" fill="none" aria-hidden="true"><path fill="none" stroke="#82f2df" stroke-width="8" stroke-linecap="round" d="M75.58 39.04 A29 29 0 0 1 25.78 66.64"/><path fill="none" stroke="#43aac5" stroke-width="8" stroke-linecap="round" d="M19.63 54.03 A29 29 0 0 1 57.44 20.58"/><circle cx="77" cy="19" r="4" fill="#f5faff"/></svg></div>
+  <div><small class="eyebrow">ORBITA AMBIENT</small>
+    <h3 id="themeName">Aurora</h3>
+    <span class="caption" id="themeCaption">Waves of mint light</span>
+  </div>
+  <div class="chips" role="group" aria-labelledby="themes" hidden>
+    <button type="button" aria-pressed="true">Aurora</button>
+    <button type="button" aria-pressed="false">Cinema</button>
+    <button type="button" aria-pressed="false">Glass</button>
+  </div>
+</div>
 </section>
 <section class="guide">
 <small class="eyebrow">DOWNLOADER · 6084015</small>
@@ -86,5 +100,5 @@
 </section>
 <footer><a id="project" href="https://github.com/1Antonio1l/Orbita-Launcher">Official Orbita Launcher repository on GitHub ↗</a><a id="back" href="#download">Back to downloads ↑</a></footer>
 </main>
-<script src="site.js?v=orbita7"></script>
+<script src="site.js?v=orbita8"></script>
 </body></html>

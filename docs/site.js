@@ -40,9 +40,9 @@ if(it!==(document.documentElement.lang==='it')){
     "Three ways to light up Home",
     "Tre modi per illuminare la Home"
   ],
-  "ambient": [
-    "Choose Aurora’s mint waves, Cinema’s warm light or the cool reflections of Glass. As you move between apps, Orbita Ambient picks up the color of each icon. You can also use your own photos.",
-    "Scegli le onde verde menta di Aurora, la luce calda di Cinema o i riflessi freddi di Glass. Quando passi da un’app all’altra, Orbita Ambient riprende il colore delle icone. Puoi anche usare le tue foto."
+  "ambientText": [
+    "Orbita Ambient picks up the color of the app you highlight. Choose a theme to preview its lighting.",
+    "Orbita Ambient riprende il colore dell’app che selezioni. Scegli un tema per vedere come cambia la luce."
   ],
   "apps": [
     "Favorites",
@@ -150,6 +150,9 @@ if(new URLSearchParams(location.search).get('stats')==='1'){
  }).catch(()=>{stats.textContent=it?'Conteggio temporaneamente non disponibile':'Download count temporarily unavailable';});
  const target=new URL(el('lang').href);target.searchParams.set('stats','1');el('lang').href=target.href;
 }
+const scene=document.querySelector('.lights');
+const choices=Array.from(scene.querySelectorAll('button'));
+const selectedTheme=()=>choices[Number(scene.dataset.mode)];
 document.addEventListener('keydown',e=>{
  if(e.key==='Tab'||e.key.startsWith('Arrow')){
   root.classList.remove('pointer');root.classList.add('keys');
@@ -158,18 +161,25 @@ document.addEventListener('keydown',e=>{
  const dir=['ArrowRight','ArrowDown'].includes(k)?1:['ArrowLeft','ArrowUp'].includes(k)?-1:0;
  if(dir){
   e.preventDefault();
+  const current=choices.indexOf(document.activeElement);
+  if(current!==-1){
+   if(k==='ArrowUp'){el('look').focus({preventScroll:true});window.scrollBy(0,-Math.floor(innerHeight*.7));return;}
+   if(k==='ArrowDown'){el('setup').focus();return;}
+   const next=(current+dir+choices.length)%choices.length;
+   choices[next].focus();selectTheme(next);return;
+  }
   if(document.activeElement!==el('look')&&!links.includes(document.activeElement)){
    el('service').focus({preventScroll:true});return;
   }
   if(dir>0&&document.activeElement===el('launcher')){el('look').focus();return;}
-  if(dir<0&&document.activeElement===el('setup')){el('look').focus();return;}
+  if(dir<0&&document.activeElement===el('setup')){selectedTheme().focus();return;}
   if(document.activeElement===el('look')){
    if(dir<0){
     if(el('look').getBoundingClientRect().top < -10){window.scrollBy(0,-Math.floor(innerHeight*.7));return;}
     el('launcher').focus();return;
    }
-   if(el('setup').getBoundingClientRect().top>innerHeight){window.scrollBy(0,Math.floor(innerHeight*.7));return;}
-   el('setup').focus();return;
+   if(scene.getBoundingClientRect().bottom>innerHeight){window.scrollBy(0,Math.floor(innerHeight*.7));return;}
+   selectedTheme().focus();return;
   }
   links[(links.indexOf(document.activeElement)+dir+links.length)%links.length].focus()}
 });
@@ -190,4 +200,60 @@ if(preview && 'IntersectionObserver' in window){
  },{threshold:.35});
  observer.observe(preview);
  document.addEventListener('visibilitychange',syncPreview);
+}
+
+// Preview one cycle only. A manual choice always wins.
+const walls=scene.querySelectorAll('.wall');
+const captions=it?['Onde di luce verde menta','Il fascio caldo di un proiettore','Riflessi freddi sul vetro']:
+ ['Waves of mint light','The warm beam of a projector','Cool reflections on glass'];
+const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
+let timers=[],played=false;
+function stopTour(){
+ timers.forEach(clearTimeout);
+ timers=[];
+}
+function selectTheme(index){
+ scene.dataset.mode=index;
+ el('themeName').textContent=choices[index].textContent;
+ el('themeCaption').textContent=captions[index];
+ choices.forEach((button,i)=>{
+  button.setAttribute('aria-pressed',String(i===index));
+  walls[i].classList.toggle('show',i===index);
+ });
+}
+function manualTheme(){played=true;stopTour()}
+choices.forEach((button,index)=>{
+ button.addEventListener('focus',manualTheme);
+ button.addEventListener('click',()=>{manualTheme();selectTheme(index)});
+});
+selectTheme(0);
+scene.querySelector('.chips').hidden=false;
+if('IntersectionObserver' in window){
+ let visible=false;
+ function syncTour(){
+  if(!visible||document.hidden||motion.matches){stopTour();return;}
+  if(played)return;
+  played=true;
+  timers=[1800,4100,6400].map((ms,i)=>setTimeout(()=>selectTheme((i+1)%3),ms));
+ }
+ const tour=new IntersectionObserver(entries=>{
+  visible=entries[entries.length-1].intersectionRatio>=.65;
+  syncTour();
+ },{threshold:.65});
+ tour.observe(scene);
+ document.addEventListener('visibilitychange',syncTour);
+ if(motion.addEventListener)motion.addEventListener('change',syncTour);
+ else if(motion.addListener)motion.addListener(syncTour);
+
+ // Content remains visible with JavaScript off or if observers are unavailable.
+ const arrivals=new IntersectionObserver(entries=>{
+  for(const entry of entries){
+   if(!entry.isIntersecting)continue;
+   arrivals.unobserve(entry.target);
+   if(!motion.matches)entry.target.classList.add('arrive');
+  }
+ },{rootMargin:'0px 0px -24px 0px'});
+ document.querySelectorAll('#look,#homeDemo,.island,.columns,#ambient,.guide').forEach(node=>{
+  if(node.getBoundingClientRect().top>=innerHeight)arrivals.observe(node);
+ });
 }
