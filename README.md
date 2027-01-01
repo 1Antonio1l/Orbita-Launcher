@@ -4,9 +4,9 @@ Orbita is a lightweight Home screen for Android TV and Google TV. Pin your favor
 
 [**Download APK**](https://github.com/1Antonio1l/Orbita-Launcher/releases/latest) · [Installation](#install-on-your-tv) · [Watch the trailer](https://github.com/1Antonio1l/Orbita-Launcher/releases/download/v3.6.0/Orbita-Trailer.mp4) · [Discussions](https://github.com/1Antonio1l/Orbita-Launcher/discussions)
 
-[![Release asset downloads](https://badgen.net/github/assets-dl/1Antonio1l/Orbita-Launcher/total?label=Release%20asset%20downloads&color=76e5ce&style=flat)](https://github.com/1Antonio1l/Orbita-Launcher/releases)
+[![Total downloads · 140+](https://img.shields.io/badge/Total_downloads-140%2B-82f2df?style=flat)](https://1antonio1l.github.io/Orbita-Launcher/?stats=1) ![GitHub views · 250+](https://img.shields.io/badge/GitHub_views-250%2B-9ac8ff?style=flat) [![GitHub stars](https://img.shields.io/github/stars/1Antonio1l/Orbita-Launcher?style=flat&label=Stars&color=ffdda1)](https://github.com/1Antonio1l/Orbita-Launcher/stargazers)
 
-![Orbita Launcher Home screen for Android TV and Google TV](Orbita.png)
+![Orbita Launcher with the Aurora, Cinema and Glass themes](Orbita.png)
 
 > [!IMPORTANT]
 > **Downloader · 6084015** — Download both APKs. Install **Orbita Accessibility** through ADB and enable it in the TV settings.
@@ -26,13 +26,15 @@ Orbita is a lightweight Home screen for Android TV and Google TV. Pin your favor
 
 ![Aurora, Cinema and Glass theme previews](themes.png)
 
-Open **Settings → Appearance → Theme**. Preview the options with the remote and press **OK** to apply one.
+Open **Settings → Appearance → Theme**. Use the arrow keys to preview each theme on Home and in the menu together. Press **OK** to save your choice or **Back** to restore the previous theme.
 
 | Theme | What changes | Try it if you prefer |
 | --- | --- | --- |
 | Aurora | Rounded navy panels and a mint highlight | A colorful Home with a clear focus indicator |
 | Cinema | Dark panels, tighter corners and warm gold highlights | A subdued interface in a dim room |
 | Glass | Clear light edges, translucent panels and sharp original app artwork | Seeing the wallpaper through menus |
+
+The two arcs in Orbita’s “O” rotate when you return with **Home** and about every two minutes while the screen is idle. The white dot stays still. To disable the animation, turn on **Reduce motion**.
 
 Weather data from [Open-Meteo](https://open-meteo.com/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
