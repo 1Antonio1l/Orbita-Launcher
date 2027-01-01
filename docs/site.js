@@ -270,7 +270,7 @@ if('IntersectionObserver' in window){
   heading.style.color='#f5fbff';
   heading.style.fontWeight='700';
   heading.textContent=it?'A cosa serve Orbita Accessibility?':'What is Orbita Accessibility for?';
-  const description=document.createTextNode(it?' Gestisce la mappatura del tasto Home e i comandi di spegnimento sui televisori compatibili, previa autorizzazione nelle impostazioni di accessibilità della TV.':' It handles Home-button mapping and power controls on compatible TVs, subject to authorization in the TV’s accessibility settings.');
+  const description=document.createTextNode(it?' Gestisce la mappatura del tasto Home e i comandi di spegnimento sui televisori compatibili.':' It handles Home-button mapping and power controls on compatible TVs.');
   purpose.append(heading,description);
   hint.after(purpose);
   oldGuide.replaceChildren(setup);
