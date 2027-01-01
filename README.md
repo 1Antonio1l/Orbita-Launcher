@@ -23,26 +23,13 @@ Orbita is a lightweight Home screen for Android TV and Google TV. Pin your favor
 - **Continue watching.** Resume shows and films from apps that share playback progress with Android TV.
 - **Control music on Home.** Expand Dynamic Island to pause a track or skip to the next one in a compatible player.
 - **Personalize your screen.** Choose a solid color, a photo or a rotating gallery. Adjust animations and add a local weather forecast.
-
-## Choose a theme
-
-![Aurora, Cinema and Glass theme previews](themes.png)
-
-With **Orbita Ambient**, the themes pair Aurora with waves of mint light, Cinema with a warm projector beam and Glass with cool reflections. Your own photos stay unchanged.
-
-Open **Settings → Appearance → Theme**. Use the arrow keys to preview each theme on Home and in the menu together. Press **OK** to save your choice or **Back** to restore the previous theme.
-
-| Theme | What changes | Try it if you prefer |
-| --- | --- | --- |
-| Aurora | Rounded navy panels and a mint highlight | A colorful Home with a clear focus indicator |
-| Cinema | Dark panels, tighter corners and warm gold highlights | A subdued interface in a dim room |
-| Glass | Clear light edges, translucent panels and sharp original app artwork | Seeing the wallpaper through menus |
+- **Preview Aurora, Cinema or Glass** in **Settings → Appearance → Theme**. Press **OK** to save or **Back** to cancel. Orbita Ambient adapts to the selected app’s colors.
 
 The two arcs in Orbita’s “O” rotate when you return with **Home** and about every two minutes while the screen is idle. The white dot stays still. To disable the animation, turn on **Reduce motion**.
 
 Weather data from [Open-Meteo](https://open-meteo.com/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-The images are illustrations of the three themes. Available features and system menus vary by device, firmware and app.
+The banner illustrates the three themes. Available features and system menus vary by device, firmware and app.
 
 ## Install on your TV
 
