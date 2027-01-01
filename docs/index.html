@@ -66,11 +66,11 @@ el('service').focus();
 async function apkTotal(){
  let total=132;
  for(let page=1; ; page++){
-  const res=await fetch('https://api.github.com/repos/'+repo+'/releases?per_page=100&page='+page);
+  const res=await fetch('https://api.github.com/repos/'+repo+'/releases?per_page=100&page='+page,{cache:'no-store'});
   if(!res.ok)throw Error();
   const releases=await res.json();
   if(!Array.isArray(releases)||(!releases.length&&page===1))throw Error();
-  for(const release of releases)for(const file of release.assets)
+  for(const release of releases)if(!release.draft&&!release.prerelease)for(const file of release.assets)
    if(file.state==='uploaded'&&file.name.endsWith('.apk'))total+=file.download_count;
   if(releases.length<100)return total;
  }
@@ -78,10 +78,10 @@ async function apkTotal(){
 if(new URLSearchParams(location.search).get('stats')==='1'){
  const stats=el('stats');
  stats.hidden=false;
- stats.textContent=it?'Almeno 140 download APK':'140+ APK downloads';
+ stats.textContent=it?'Conteggio download…':'Counting downloads…';
  apkTotal().then(n=>{
   stats.textContent=it?'Download totali degli APK · '+n+' (Launcher e Accessibility)':'Total APK downloads · '+n+' (Launcher and Accessibility)';
- }).catch(()=>{});
+ }).catch(()=>{stats.textContent=it?'Conteggio temporaneamente non disponibile':'Download count temporarily unavailable';});
  el('lang').href+='&stats=1';
 }
 document.addEventListener('keydown',e=>{

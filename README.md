@@ -2,9 +2,9 @@
 
 Orbita is a lightweight Home screen for Android TV and Google TV. Pin your favorite apps, pick up a show where you left off and control your music with the remote.
 
-[**Download APK**](https://github.com/1Antonio1l/Orbita-Launcher/releases/latest) · [Installation](#install-on-your-tv) · [Watch the trailer](https://github.com/1Antonio1l/Orbita-Launcher/releases/download/v3.6.0/Orbita-Trailer.mp4) · [Discussions](https://github.com/1Antonio1l/Orbita-Launcher/discussions)
+[**Download APK**](https://github.com/1Antonio1l/Orbita-Launcher/releases/latest) · [Installation](#install-on-your-tv) · [Discussions](https://github.com/1Antonio1l/Orbita-Launcher/discussions)
 
-[![Total downloads · 140+](https://img.shields.io/badge/Total_downloads-140%2B-82f2df?style=flat)](https://1antonio1l.github.io/Orbita-Launcher/?stats=1) ![GitHub views · 250+](https://img.shields.io/badge/GitHub_views-250%2B-9ac8ff?style=flat) [![GitHub stars](https://img.shields.io/github/stars/1Antonio1l/Orbita-Launcher?style=flat&label=Stars&color=ffdda1)](https://github.com/1Antonio1l/Orbita-Launcher/stargazers)
+[![Total downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2F1Antonio1l%2FOrbita-Launcher%2Fmetrics%2Fdownloads.json&cacheSeconds=300)](https://1antonio1l.github.io/Orbita-Launcher/?stats=1) ![GitHub views · 250+](https://img.shields.io/badge/GitHub_views-250%2B-9ac8ff?style=flat) [![GitHub stars](https://img.shields.io/github/stars/1Antonio1l/Orbita-Launcher?style=flat&label=Stars&color=ffdda1)](https://github.com/1Antonio1l/Orbita-Launcher/stargazers)
 
 ![Orbita Launcher with the Aurora, Cinema and Glass themes](Orbita.png)
 
@@ -26,6 +26,8 @@ Orbita is a lightweight Home screen for Android TV and Google TV. Pin your favor
 
 ![Aurora, Cinema and Glass theme previews](themes.png)
 
+With **Orbita Ambient**, the upcoming themes pair Aurora with waves of mint light, Cinema with a warm projector beam and Glass with cool reflections. Your own photos stay unchanged.
+
 Open **Settings → Appearance → Theme**. Use the arrow keys to preview each theme on Home and in the menu together. Press **OK** to save your choice or **Back** to restore the previous theme.
 
 | Theme | What changes | Try it if you prefer |
@@ -38,7 +40,7 @@ The two arcs in Orbita’s “O” rotate when you return with **Home** and abou
 
 Weather data from [Open-Meteo](https://open-meteo.com/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-The trailer and theme previews are promotional recreations. Available features and system menus vary by device, firmware and app.
+The images preview the upcoming theme designs. Available features and system menus vary by device, firmware and app.
 
 ## Install on your TV
 
