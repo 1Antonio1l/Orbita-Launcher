@@ -5,7 +5,7 @@ const it=(langParam||(document.documentElement.lang==='it'?'it':navigator.langua
 if(it!==(document.documentElement.lang==='it')){
  document.documentElement.lang=it?'it':'en';
  const demo=el('homeDemo');
- demo.src=demo.src.replace(/home-(en|it)\.png$/,it?'home-it.png':'home-en.png');
+ demo.src=demo.src.replace(/home-(en|it)\.png/,it?'home-it.png':'home-en.png');
  demo.alt=["Illustration of Orbita Launcher with weather, music and favorite apps", "Home dimostrativa di Orbita Launcher con meteo, musica e app preferite"][it?1:0];
  const local={"look":["The Orbita Home screen", "La Home di Orbita"],"title": ["Download both APKs", "Scarica entrambi gli APK"], "intro": ["Orbita Launcher puts your favorite apps, shows and music on one Home screen for Android TV and Google TV.", "Con Orbita Launcher ritrovi app preferite, serie e musica sulla stessa schermata Home di Android TV e Google TV."], "info": ["Install the launcher directly. For Accessibility, cancel the installation prompt and keep the APK for ADB TV.", "Installa direttamente il launcher. Per Accessibility, annulla la richiesta di installazione e conserva il file per ADB TV."], "one": ["01 · Install with ADB TV", "01 · Installa con ADB TV"], "two": ["02 · Install directly", "02 · Installa direttamente"], "help": ["Setup guide", "Guida all’installazione"], "more": ["Explore Orbita ↓", "Scopri Orbita ↓"], "themes": ["Three ways to light up Home", "Tre modi per illuminare la Home"], "ambient": ["Choose Aurora’s mint waves, Cinema’s warm light or the cool reflections of Glass. As you move between apps, Orbita Ambient picks up the color of each icon. You can also use your own photos.", "Scegli le onde verde menta di Aurora, la luce calda di Cinema o i riflessi freddi di Glass. Quando passi da un’app all’altra, Orbita Ambient riprende il colore delle icone. Puoi anche usare le tue foto."], "apps": ["Your apps, one click away", "Le tue app a portata di telecomando"], "appText": ["Pin favorites to Home. Press Down to browse all apps or resume a show from an app that shares your progress with Android TV.", "Fissa le app preferite sulla Home. Premi Giù per vedere tutte le app o riprendi una serie da dove eri rimasto con i servizi che condividono i progressi con Android TV."], "music": ["Music on Home", "La musica sulla Home"], "musicText": ["Expand Dynamic Island to pause the music or skip a track without opening your player. Works with compatible music apps.", "Espandi Dynamic Island per mettere in pausa la musica o cambiare brano senza aprire il lettore. Funziona con le app musicali compatibili."], "guide": ["What does Orbita Accessibility do?", "A cosa serve Orbita Accessibility?"], "serviceText": ["Orbita Accessibility handles Home button mapping and power controls. Install it through ADB, then enable it in your TV’s Accessibility settings. If Home still opens the original launcher, enable Home button interception in Orbita’s Home screen settings.", "Orbita Accessibility gestisce la mappatura del tasto Home e i comandi di spegnimento. Installalo tramite ADB e attivalo nelle impostazioni di accessibilità della TV. Se il tasto Home apre ancora il launcher originale, in Orbita vai su Impostazioni → Schermata Home e attiva Intercetta tasto Home."], "setup": ["Read the installation guide →", "Leggi la guida all’installazione →"], "project": ["Official Orbita Launcher repository on GitHub ↗", "Progetto ufficiale di Orbita Launcher su GitHub ↗"], "back": ["Back to downloads ↑", "Torna ai download ↑"]};
  for(const k of Object.keys(local))el(k).textContent=local[k][it?1:0];
@@ -27,7 +27,10 @@ function selectFiles(release){
  return {urls,v};
 }
 el('back').addEventListener('click',e=>{e.preventDefault();window.scrollTo(0,0);el('service').focus();});
-if(!location.hash)el('service').focus({preventScroll:true});
+const root=document.documentElement;
+const pointerMode=()=>{root.classList.remove('keys');root.classList.add('pointer')};
+document.addEventListener('pointermove',pointerMode);
+document.addEventListener('pointerdown',pointerMode);
 // 132 downloads through 3.6.4 and 12 for superseded 3.6.5 launcher builds.
 async function apkTotal(){
  let total=144;
@@ -51,10 +54,16 @@ if(new URLSearchParams(location.search).get('stats')==='1'){
  const target=new URL(el('lang').href);target.searchParams.set('stats','1');el('lang').href=target.href;
 }
 document.addEventListener('keydown',e=>{
+ if(e.key==='Tab'||e.key.startsWith('Arrow')){
+  root.classList.remove('pointer');root.classList.add('keys');
+ }
  const k=e.key,links=Array.from(document.links);
  const dir=['ArrowRight','ArrowDown'].includes(k)?1:['ArrowLeft','ArrowUp'].includes(k)?-1:0;
  if(dir){
   e.preventDefault();
+  if(document.activeElement!==el('look')&&!links.includes(document.activeElement)){
+   el('service').focus({preventScroll:true});return;
+  }
   if(k==='ArrowDown'&&document.activeElement===el('lang')){el('look').focus();return;}
   if(document.activeElement===el('look')){
    if(dir<0){el('more').focus();return;}

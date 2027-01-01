@@ -5,7 +5,8 @@ svg{width:2em;vertical-align:middle;margin-right:.45em}h1{margin:0;font-size:1.5
 p{margin:0 0 1.5em;color:#c4dae3;max-width:48em}a{color:#86e7d3;text-underline-offset:.2em}
 .pair a{flex:1 1 270px;display:block;padding:1.15em;border-radius:18px;text-decoration:none;background:#173248;border:1px solid #416073;color:white;font-weight:650}
 .pair a:first-child{background:#88edcf;color:#092739;border-color:transparent}.pair span{display:block;font-size:.74em;font-weight:500;opacity:.86;margin-top:.35em}
-a:focus,a:hover{outline:4px solid white;outline-offset:5px}nav{margin-top:1.4em;font-size:.86em}nav a:last-child{margin-left:auto}
+html.pointer a:focus{outline:none}
+html:not(.keys) a:hover,html:not(.pointer) a:focus{outline:4px solid white;outline-offset:5px}nav{margin-top:1.4em;font-size:.86em}nav a:last-child{margin-left:auto}
 
 body{background:radial-gradient(ellipse 75% 680px at 12% 0%,#12454c,transparent),#081321}
 header small,.eyebrow{color:#8debd5;letter-spacing:.07em;font-weight:600}
