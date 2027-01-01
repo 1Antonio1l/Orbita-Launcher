@@ -25,7 +25,13 @@ h1{font-size:1.24em}svg{width:1.78em}.headlinks{font-size:.8em;display:flex;gap:
 .hero p{margin:0;max-width:38em;font-size:.94em;color:#c0d0e1}.hero p strong{display:block;color:#9af7df;font-weight:650;margin:.48em 0 .08em}
 .code{flex-shrink:0;text-align:center;padding:.7em 1.4em;background:#092531;border:1px solid #68d7cd61;border-radius:16px}
 .code span{font-size:.76em;color:#ddfafa}.code strong{display:block;color:#9af7df;font-size:1.9em;letter-spacing:.09em}
-.install{margin:1.4em 0 .75em}.install h3{margin:0;font-size:1.12em}.install a{font-size:.79em}
+@media(min-width:681px){
+ .hero{display:grid;grid-template-columns:minmax(0,1fr) 34%;gap:1.25em}
+ .code{display:grid;align-content:center;min-height:8em;padding:1em .5em}
+ .code span{font-size:.86em}
+ .code strong{font-size:clamp(30px,4vw,56px)}
+}
+.install{margin:1.15em 0 .75em}.install h3{margin:0;font-size:1.12em}.install a{font-size:.79em}
 .pair{align-items:stretch;gap:.8em}.pair a,.pair a:first-child{padding:.95em 1.05em;background:linear-gradient(120deg,#152f40,#122438);border:1px solid #90c2d64d;border-radius:16px;color:#f6fcff}
 .pair a div{gap:.65em;justify-content:flex-start;font-size:1.12em;letter-spacing:-.02em}
 em{font-style:normal;color:#98f1da;font-size:.64em;letter-spacing:.06em}
