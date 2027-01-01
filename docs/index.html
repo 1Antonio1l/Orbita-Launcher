@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbita Launcher for Android TV and Google TV</title>
+<meta name="description" content="Download Orbita Launcher and Orbita Accessibility for Android TV and Google TV. Customize your Home screen with favorite apps, music controls and rotating wallpapers.">
+<link rel="canonical" href="https://1antonio1l.github.io/Orbita-Launcher/">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(ellipse at 16% 0%,#143d4d,transparent 58%),#081321;color:#f5fbff;font:clamp(16px,1.8vw,28px)/1.4 system-ui,sans-serif}
+main{width:min(88%,1050px);padding:4vh 0}header,footer,.pair{display:flex;align-items:center;gap:1em;flex-wrap:wrap}header{justify-content:space-between}
+svg{width:2em;vertical-align:middle;margin-right:.45em}b{font-size:1.55em;letter-spacing:-.04em}small,footer{font-size:.8em;color:#bed3df}h1{font-size:clamp(29px,4vw,70px);letter-spacing:-.04em;line-height:1.1;margin:.9em 0 .45em}
+p{margin:0 0 1.5em;color:#c4dae3;max-width:48em}a{color:#86e7d3;text-underline-offset:.2em}
+.pair a{flex:1 1 270px;display:block;padding:1.15em;border-radius:18px;text-decoration:none;background:#173248;border:1px solid #416073;color:white;font-weight:650}
+.pair a:first-child{background:#88edcf;color:#092739;border-color:transparent}.pair span{display:block;font-size:.74em;font-weight:500;opacity:.86;margin-top:.35em}
+a:focus,a:hover{outline:4px solid white;outline-offset:5px}footer{margin-top:2em}footer a:last-child{margin-left:auto}
+</style>
+<main>
+<header><b><svg viewBox="0 0 80 56" fill="none" aria-hidden="true"><circle cx="40" cy="28" r="20" stroke="#8aedcf" stroke-width="5"/><ellipse cx="40" cy="28" rx="38" ry="9" stroke="#8aedcf" transform="rotate(-24 40 28)" stroke-width="3"/><circle cx="70" cy="10" r="5" fill="#fff"/></svg>Orbita Launcher</b><small>Android TV &amp; Google TV</small></header>
+<h1 id="title">Download both APKs</h1>
+<p id="info">Download each file separately. For Accessibility, cancel the installation prompt and keep the APK for ADB TV.</p>
+<div class="pair">
+<a id="service" href="https://github.com/1Antonio1l/Orbita-Launcher/releases/latest">↓ Orbita Accessibility<span id="one">01 · Install with ADB TV</span></a>
+<a id="launcher" href="https://github.com/1Antonio1l/Orbita-Launcher/releases/latest">↓ Orbita Launcher<span id="two">02 · Install directly</span></a>
+</div>
+<footer><a id="help" href="https://github.com/1Antonio1l/Orbita-Launcher/blob/main/GUIDE.md">Setup guide</a><a href="https://github.com/1Antonio1l/Orbita-Launcher">GitHub ↗</a><a id="lang" href="?lang=it">Italiano</a></footer>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+const it=(new URLSearchParams(location.search).get('lang')||navigator.language).startsWith('it');
+if(it){
+ document.documentElement.lang='it';
+ el('title').textContent='Scarica entrambi gli APK';
+ el('info').textContent='Scarica un file alla volta. Per Accessibility, annulla la richiesta di installazione e conserva il file per ADB TV.';
+ el('one').textContent='01 · Installa con ADB TV';
+ el('two').textContent='02 · Installa direttamente';
+ el('help').textContent='Guida all’installazione'; el('help').href=el('help').href.replace('GUIDE.md','GUIDA.md');
+ el('lang').textContent='English'; el('lang').href='?lang=en';
+}
+const repo='1Antonio1l/Orbita-Launcher';
+function selectFiles(release){
+ if(!release||release.draft||release.prerelease||!/^v\d+\.\d+\.\d+$/.test(release.tag_name))throw Error();
+ const v=release.tag_name.slice(1);
+ const assets=release.assets.filter(a=>a.state==='uploaded'&&a.size>0);
+ const urls=['Orbita-Accessibility-'+v+'.apk','Orbita-'+v+'.apk'].map(name=>{
+  const url='https://github.com/'+repo+'/releases/download/'+release.tag_name+'/'+name;
+  if(!assets.some(a=>a.name===name&&a.browser_download_url===url))throw Error();
+  return url;
+ });
+ return {urls,v};
+}
+el('service').focus();
+document.addEventListener('keydown',e=>{
+ const k=e.key,links=Array.from(document.links);
+ const dir=['ArrowRight','ArrowDown'].includes(k)?1:['ArrowLeft','ArrowUp'].includes(k)?-1:0;
+ if(dir){e.preventDefault(); links[(links.indexOf(document.activeElement)+dir+links.length)%links.length].focus()}
+});
+fetch('https://api.github.com/repos/'+repo+'/releases/latest',{cache:'no-store'}).then(r=>r.json()).then(selectFiles).then(data=>{
+ el('service').href=data.urls[0];el('launcher').href=data.urls[1];
+}).catch(()=>{
+ el('info').textContent=it?'Apri la release su GitHub e cerca i due APK in Assets.':'Open the GitHub release and look for both APKs under Assets.';
+});
+</script>
+</html>
