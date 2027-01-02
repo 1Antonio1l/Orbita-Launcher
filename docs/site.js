@@ -8,6 +8,10 @@ if(it!==(document.documentElement.lang==='it')){
  demo.src=demo.src.replace(/home-(en|it)\.png/,it?'home-it.png':'home-en.png');
  demo.alt=["Orbita Home demo with Beyond the Peaks in Continue watching, music and favorite apps", "Home dimostrativa di Orbita con Oltre le vette in Continua a guardare, musica e app preferite"][it?1:0];
  const local={
+  "starTitle": ["Enjoying Orbita?", "Ti piace Orbita?"],
+  "starTip": ["Click Star on GitHub to help others discover Orbita.", "Premi Star su GitHub per far conoscere Orbita ad altri utenti."],
+  "starAction": ["Star on GitHub", "Lascia una stella su GitHub"],
+
   "homeTitle": [
     "The Orbita Home screen",
     "La Home di Orbita"
@@ -277,3 +281,13 @@ if('IntersectionObserver' in window){
   oldGuide.classList.remove('guide');
  }
 }
+
+const counter=el('starCount');
+if(counter)fetch('https://api.github.com/repos/'+repo,{cache:'no-cache'})
+ .then(response=>response.ok?response.json():null)
+ .then(data=>{
+  const count=data?.stargazers_count;
+  if(!Number.isSafeInteger(count)||count<0)return;
+  counter.textContent=count.toLocaleString(it?'it-IT':'en-US');
+  counter.hidden=false;
+ }).catch(()=>{}); // Keep the link usable when GitHub is unavailable.
