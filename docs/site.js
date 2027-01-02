@@ -8,9 +8,6 @@ if(it!==(document.documentElement.lang==='it')){
  demo.src=demo.src.replace(/home-(en|it)\.png/,it?'home-it.png':'home-en.png');
  demo.alt=["Orbita Home demo with Beyond the Peaks in Continue watching, music and favorite apps", "Home dimostrativa di Orbita con Oltre le vette in Continua a guardare, musica e app preferite"][it?1:0];
  const local={
-  "starTitle": ["Enjoying Orbita?", "Ti piace Orbita?"],
-  "starTip": ["Click Star on GitHub to help others discover Orbita.", "Premi Star su GitHub per far conoscere Orbita ad altri utenti."],
-  "starAction": ["Star on GitHub", "Lascia una stella su GitHub"],
 
   "homeTitle": [
     "The Orbita Home screen",
@@ -282,6 +279,9 @@ if('IntersectionObserver' in window){
  }
 }
 
+const starLink=el('starLink');
+starLink.title=it?'Lascia una stella su GitHub':'Star Orbita on GitHub';
+starLink.setAttribute('aria-label',starLink.title);
 const counter=el('starCount');
 if(counter)fetch('https://api.github.com/repos/'+repo,{cache:'no-cache'})
  .then(response=>response.ok?response.json():null)
@@ -290,4 +290,5 @@ if(counter)fetch('https://api.github.com/repos/'+repo,{cache:'no-cache'})
   if(!Number.isSafeInteger(count)||count<0)return;
   counter.textContent=count.toLocaleString(it?'it-IT':'en-US');
   counter.hidden=false;
+  starLink.setAttribute('aria-label',starLink.title+', '+counter.textContent+(it?(count===1?' stella':' stelle'):(count===1?' star':' stars')));
  }).catch(()=>{}); // Keep the link usable when GitHub is unavailable.

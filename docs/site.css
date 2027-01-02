@@ -215,11 +215,10 @@ header .arcs{transform-origin:0 0}
  .hero .code:before,.hero .code:after{background:CanvasText}
 }
 
-.support{display:flex;align-items:center;justify-content:space-between;gap:1.2em;flex-wrap:wrap;padding:1.5em;border:1px solid #78e9db44;border-radius:20px;background:radial-gradient(ellipse at 86% 110%,#1d827546,transparent 58%),linear-gradient(115deg,#11273b,#0c1a28)}
-.support h2{margin:0 0 .22em;font-size:1.45em;letter-spacing:-.04em}
-.support p{margin:0;color:#c0d0e1;font-size:.86em;text-wrap:balance}
-#starLink{display:inline-flex;align-items:center;justify-content:center;gap:.65em;padding:.8em 1.15em;color:#e3fff8;background:#12353e;border:1px solid #84f6d884;border-radius:4em;font-size:.86em;font-weight:650;text-decoration:none}
+#starLink{display:inline-flex;align-items:center;justify-content:center;gap:.55em;padding:.42em .9em;color:#e3fff8;background:#12353e;border:1px solid #84f6d884;border-radius:4em;font-size:1em;font-weight:650;text-decoration:none}
 #starLink span:first-child{color:#ffdc89;font-size:1.4em;line-height:1;text-shadow:0 0 16px #ffcd6844}
 #starCount{border-left:1px solid #acffe555;padding-left:.7em;color:#9af7df}
 #starLink:hover,html:not(.pointer) #starLink:focus{background:#19504f;box-shadow:0 0 0 3px #8df4dc,0 0 24px #66ecce36}
-@media(max-width:680px){.support{padding:1.15em;text-align:center;justify-content:center;gap:1em}#starLink{font-size:.82em;padding:.85em}}
+@media(max-width:680px){#starLink{gap:.4em;padding:.45em .65em}#starCount{padding-left:.45em}}
+@media(max-width:400px){header h1{font-size:clamp(15px,4.3vw,18px)}.headlinks{gap:.6em}#starLink{padding:.45em .5em}}
+@media(max-width:355px){#starLink span:nth-child(2){display:none}}
