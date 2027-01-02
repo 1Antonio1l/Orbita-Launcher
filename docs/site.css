@@ -221,4 +221,9 @@ header .arcs{transform-origin:0 0}
 #starLink:hover,html:not(.pointer) #starLink:focus{background:#19504f;box-shadow:0 0 0 3px #8df4dc,0 0 24px #66ecce36}
 @media(max-width:680px){#starLink{gap:.4em;padding:.45em .65em}#starCount{padding-left:.45em}}
 @media(max-width:400px){header h1{font-size:clamp(15px,4.3vw,18px)}.headlinks{gap:.6em}#starLink{padding:.45em .5em}}
-@media(max-width:355px){#starLink span:nth-child(2){display:none}}
+@media(max-width:520px){
+ header{display:grid;grid-template-columns:1fr auto;row-gap:10px}
+ .headlinks{display:contents}
+ #lang{grid-area:1/2;font-size:13px}
+ #starLink{grid-column:1/-1;font-size:13px;padding:.52em .7em}
+}

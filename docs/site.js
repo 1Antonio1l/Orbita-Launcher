@@ -281,6 +281,7 @@ if('IntersectionObserver' in window){
 
 const starLink=el('starLink');
 starLink.title=it?'Lascia una stella su GitHub':'Star Orbita on GitHub';
+el('starAction').textContent=it?starLink.title:'Star on GitHub';
 starLink.setAttribute('aria-label',starLink.title);
 const counter=el('starCount');
 if(counter)fetch('https://api.github.com/repos/'+repo,{cache:'no-cache'})
